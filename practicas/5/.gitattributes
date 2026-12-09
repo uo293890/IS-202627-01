@@ -1,0 +1,6 @@
+* text=auto eol=lf
+wowza/conf/** -whitespace
+*.png binary
+*.jpg binary
+*.pdf binary
+memoria/evidencias/* -text -whitespace

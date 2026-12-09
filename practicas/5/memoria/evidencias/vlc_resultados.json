@@ -1,0 +1,26 @@
+[
+  {
+    "protocolo": "hls",
+    "url": "http://10.38.8.100:1935/videodemanda/mp4:sample.mp4/playlist.m3u8",
+    "exit": 0,
+    "fotogramas": 5
+  },
+  {
+    "protocolo": "dash",
+    "url": "http://10.38.8.100:1935/videodemanda/mp4:sample.mp4/manifest.mpd",
+    "exit": 0,
+    "fotogramas": 5
+  },
+  {
+    "protocolo": "rtmp",
+    "url": "rtmp://10.38.8.100:1935/videodemanda/mp4:sample.mp4",
+    "exit": 0,
+    "fotogramas": 5
+  },
+  {
+    "protocolo": "rtsp",
+    "url": "rtsp://10.38.8.100:1935/videodemanda/mp4:sample.mp4",
+    "exit": 0,
+    "fotogramas": 4
+  }
+]

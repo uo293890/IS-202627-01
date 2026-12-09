@@ -1,0 +1,475 @@
+{
+  "entorno": {
+    "fecha": "2026-12-09T16:24:24.857341+00:00",
+    "host": "is-99",
+    "contenedores": [
+      "wowza | wowzamedia/wowza-streaming-engine-linux:4.8.17 | 0.0.0.0:1935->1935/tcp, [::]:1935->1935/tcp, 0.0.0.0:8086-8088->8086-8088/tcp, [::]:8086-8088->8086-8088/tcp, 0.0.0.0:5004-5008->5004-5008/udp, [::]:5004-5008->5004-5008/udp",
+      "nginx-p5 | nginx | 0.0.0.0:80->80/tcp, [::]:80->80/tcp"
+    ]
+  },
+  "http_range": {
+    "url": "http://10.38.8.100/video5/big_buck_bunny.mp4",
+    "estado": 206,
+    "Content-Range": "bytes 1048576-1049599/5510872",
+    "Accept-Ranges": null,
+    "bytes": 1024,
+    "sha256": "f9f330c270ad0ed824b18bd0567da3ba63395a4d038c492e27f23878f9b65a69",
+    "coincide_con_original": true
+  },
+  "codecs_html5": {
+    "big_buck_bunny.webm": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "vp8",
+          "codec_type": "video",
+          "width": 640,
+          "height": 360
+        },
+        {
+          "codec_name": "vorbis",
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "61.509000"
+      }
+    },
+    "big_buck_bunny.mp4": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "bit_rate": "65075"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 640,
+          "height": 360,
+          "bit_rate": "612177"
+        },
+        {
+          "codec_type": "data",
+          "bit_rate": "45858"
+        },
+        {
+          "codec_type": "data",
+          "bit_rate": "5514"
+        }
+      ],
+      "format": {
+        "duration": "60.095011"
+      }
+    },
+    "big_buck_bunny.ogv": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_type": "data"
+        },
+        {
+          "codec_name": "theora",
+          "codec_type": "video",
+          "width": 640,
+          "height": 360
+        },
+        {
+          "codec_name": "vorbis",
+          "codec_type": "audio",
+          "bit_rate": "96000"
+        }
+      ],
+      "format": {
+        "duration": "60.708333"
+      }
+    }
+  },
+  "vod_hls": {
+    "http": 200,
+    "tipo": "application/vnd.apple.mpegurl",
+    "variantes": [
+      {
+        "anuncio": "#EXT-X-STREAM-INF:BANDWIDTH=724320,CODECS=\"avc1.42e01e,mp4a.40.2\",RESOLUTION=640x360",
+        "segmento": "http://10.38.8.100:1935/videodemanda/mp4:sample.mp4/media_w1608668080_0.ts",
+        "http": 200,
+        "bytes": 834720,
+        "multimedia": {
+          "programs": [
+            {
+              "streams": [
+                {
+                  "codec_name": "timed_id3",
+                  "codec_type": "data"
+                },
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 640,
+                  "height": 360
+                },
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "bit_rate": "73010"
+                }
+              ]
+            }
+          ],
+          "streams": [
+            {
+              "codec_name": "timed_id3",
+              "codec_type": "data"
+            },
+            {
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 640,
+              "height": 360
+            },
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "bit_rate": "73010"
+            }
+          ],
+          "format": {
+            "duration": "10.666667"
+          }
+        }
+      }
+    ]
+  },
+  "mpeg_dash": {
+    "vod": {
+      "http": 200,
+      "tipo": "application/dash+xml",
+      "representaciones": [
+        {
+          "id": "p0va0br612178",
+          "codecs": "avc1.42e01e",
+          "sar": "1:1",
+          "bandwidth": "612178"
+        },
+        {
+          "id": "p0aa0br65075",
+          "codecs": "mp4a.40.2",
+          "audioSamplingRate": "22050",
+          "bandwidth": "65075"
+        }
+      ]
+    },
+    "abr": {
+      "http": 200,
+      "tipo": "application/dash+xml",
+      "representaciones": [
+        {
+          "id": "p0va0br170819",
+          "codecs": "avc1.42400b",
+          "width": "212",
+          "height": "120",
+          "sar": "1:1",
+          "bandwidth": "170819"
+        },
+        {
+          "id": "p0va0br344453",
+          "codecs": "avc1.4d400c",
+          "width": "320",
+          "height": "180",
+          "sar": "1:1",
+          "bandwidth": "344453"
+        },
+        {
+          "id": "p0va0br644274",
+          "codecs": "avc1.4d4015",
+          "width": "476",
+          "height": "268",
+          "sar": "1:1",
+          "bandwidth": "644274"
+        },
+        {
+          "id": "p0va0br993719",
+          "codecs": "avc1.4d401e",
+          "width": "640",
+          "height": "360",
+          "sar": "1:1",
+          "bandwidth": "993719"
+        },
+        {
+          "id": "p0aa0br131804",
+          "codecs": "mp4a.40.2",
+          "audioSamplingRate": "48000",
+          "bandwidth": "131804"
+        }
+      ]
+    }
+  },
+  "abr_hls": {
+    "http": 200,
+    "tipo": "application/vnd.apple.mpegurl",
+    "variantes": [
+      {
+        "anuncio": "#EXT-X-STREAM-INF:BANDWIDTH=302623,RESOLUTION=212x120",
+        "segmento": "http://10.38.8.100:1935/abr/smil:conejo.smil/media_w1093754796_b302623_0.ts",
+        "http": 200,
+        "bytes": 383144,
+        "multimedia": {
+          "programs": [
+            {
+              "streams": [
+                {
+                  "codec_name": "timed_id3",
+                  "codec_type": "data"
+                },
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 212,
+                  "height": 120
+                },
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "bit_rate": "132855"
+                }
+              ]
+            }
+          ],
+          "streams": [
+            {
+              "codec_name": "timed_id3",
+              "codec_type": "data"
+            },
+            {
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 212,
+              "height": 120
+            },
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "bit_rate": "132855"
+            }
+          ],
+          "format": {
+            "duration": "10.000000"
+          }
+        }
+      },
+      {
+        "anuncio": "#EXT-X-STREAM-INF:BANDWIDTH=476257,RESOLUTION=320x180",
+        "segmento": "http://10.38.8.100:1935/abr/smil:conejo.smil/media_w1093754796_b476257_0.ts",
+        "http": 200,
+        "bytes": 752188,
+        "multimedia": {
+          "programs": [
+            {
+              "streams": [
+                {
+                  "codec_name": "timed_id3",
+                  "codec_type": "data"
+                },
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 320,
+                  "height": 180
+                },
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "bit_rate": "132855"
+                }
+              ]
+            }
+          ],
+          "streams": [
+            {
+              "codec_name": "timed_id3",
+              "codec_type": "data"
+            },
+            {
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 320,
+              "height": 180
+            },
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "bit_rate": "132855"
+            }
+          ],
+          "format": {
+            "duration": "12.042000"
+          }
+        }
+      },
+      {
+        "anuncio": "#EXT-X-STREAM-INF:BANDWIDTH=776078,RESOLUTION=476x268",
+        "segmento": "http://10.38.8.100:1935/abr/smil:conejo.smil/media_w1093754796_b776078_0.ts",
+        "http": 200,
+        "bytes": 996400,
+        "multimedia": {
+          "programs": [
+            {
+              "streams": [
+                {
+                  "codec_name": "timed_id3",
+                  "codec_type": "data"
+                },
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 476,
+                  "height": 268
+                },
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "bit_rate": "132855"
+                }
+              ]
+            }
+          ],
+          "streams": [
+            {
+              "codec_name": "timed_id3",
+              "codec_type": "data"
+            },
+            {
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 476,
+              "height": 268
+            },
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "bit_rate": "132855"
+            }
+          ],
+          "format": {
+            "duration": "12.042000"
+          }
+        }
+      },
+      {
+        "anuncio": "#EXT-X-STREAM-INF:BANDWIDTH=1125523,RESOLUTION=640x360",
+        "segmento": "http://10.38.8.100:1935/abr/smil:conejo.smil/media_w1093754796_b1125523_0.ts",
+        "http": 200,
+        "bytes": 1629208,
+        "multimedia": {
+          "programs": [
+            {
+              "streams": [
+                {
+                  "codec_name": "timed_id3",
+                  "codec_type": "data"
+                },
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 640,
+                  "height": 360
+                },
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "bit_rate": "132855"
+                }
+              ]
+            }
+          ],
+          "streams": [
+            {
+              "codec_name": "timed_id3",
+              "codec_type": "data"
+            },
+            {
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 640,
+              "height": 360
+            },
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "bit_rate": "132855"
+            }
+          ],
+          "format": {
+            "duration": "12.042000"
+          }
+        }
+      }
+    ]
+  },
+  "directo_hls": {
+    "http": 200,
+    "tipo": "application/vnd.apple.mpegurl",
+    "variantes": [
+      {
+        "anuncio": "#EXT-X-STREAM-INF:BANDWIDTH=1533851,CODECS=\"avc1.64001e,mp4a.40.34\",RESOLUTION=720x404",
+        "segmento": "http://10.38.8.100:1935/envivo/cam.stream/media_w1772186936_1.ts",
+        "http": 200,
+        "bytes": 1773968,
+        "multimedia": {
+          "programs": [
+            {
+              "streams": [
+                {
+                  "codec_name": "timed_id3",
+                  "codec_type": "data"
+                },
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 720,
+                  "height": 404
+                },
+                {
+                  "codec_name": "mp3",
+                  "codec_type": "audio",
+                  "bit_rate": "128000"
+                }
+              ]
+            }
+          ],
+          "streams": [
+            {
+              "codec_name": "timed_id3",
+              "codec_type": "data"
+            },
+            {
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 720,
+              "height": 404
+            },
+            {
+              "codec_name": "mp3",
+              "codec_type": "audio",
+              "bit_rate": "128000"
+            }
+          ],
+          "format": {
+            "duration": "10.320000"
+          }
+        }
+      }
+    ]
+  },
+  "configuracion": {
+    "aplicaciones": {
+      "videodemanda": "default",
+      "envivo": "live",
+      "abr": "default"
+    },
+    "smil": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<smil title=\"Big Buck Bunny - cuatro calidades\">\n\t<body>\n\t\t<switch>\n\t\t\t<video height=\"120\" src=\"mp4:conejo_300.mp4\" width=\"212\">\n\t\t\t\t<param name=\"videoBitrate\" value=\"170819\" valuetype=\"data\"></param>\n\t\t\t\t<param name=\"audioBitrate\" value=\"131804\" valuetype=\"data\"></param>\n\t\t\t</video>\n\t\t\t<video height=\"180\" src=\"mp4:conejo_450.mp4\" width=\"320\">\n\t\t\t\t<param name=\"videoBitrate\" value=\"344453\" valuetype=\"data\"></param>\n\t\t\t\t<param name=\"audioBitrate\" value=\"131804\" valuetype=\"data\"></param>\n\t\t\t</video>\n\t\t\t<video height=\"268\" src=\"mp4:conejo_750.mp4\" width=\"476\">\n\t\t\t\t<param name=\"videoBitrate\" value=\"644274\" valuetype=\"data\"></param>\n\t\t\t\t<param name=\"audioBitrate\" value=\"131804\" valuetype=\"data\"></param>\n\t\t\t</video>\n\t\t\t<video height=\"360\" src=\"mp4:conejo_1100.mp4\" width=\"640\">\n\t\t\t\t<param name=\"videoBitrate\" value=\"993719\" valuetype=\"data\"></param>\n\t\t\t\t<param name=\"audioBitrate\" value=\"131804\" valuetype=\"data\"></param>\n\t\t\t</video>\n\t\t</switch>\n\t</body>\n</smil>\n",
+    "entrada": "udp://0.0.0.0:5004",
+    "arranque": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Root version=\"1\">\n\t<StartupStreams>\n\t\t<StartupStream>\n\t\t\t<Application>envivo/_definst_</Application>\n\t\t\t<StreamName>cam.stream</StreamName>\n\t\t\t<MediaCasterType>rtp</MediaCasterType>\n\t\t</StartupStream>\n\t</StartupStreams>\n</Root>\n"
+  }
+}

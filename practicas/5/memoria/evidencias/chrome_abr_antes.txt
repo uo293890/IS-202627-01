@@ -1,0 +1,94 @@
+Window: "HLS con ABR con Video.js - Google Chrome", App: chrome.exe.
+	0 window (ventana) HLS con ABR con Video.js - Google Chrome Secondary Actions: Raise
+		1 pane (panel) (disabled)
+		2 pane (región) HLS con ABR con Video.js: reproducción de audio - Google Chrome
+			3 pane (región)
+				4 pane (región)
+					5 pane (región)
+						6 button (botón) Minimizar ID: view_1
+						41 button (botón) Maximizar ID: view_2
+						8 button (botón) Cerrar ID: view_4
+					9 pane (región)
+						10 pane (región)
+							11 toolbar (barra de herramientas) ID: view_1000
+								12 button (botón) Volver ID: view_1001
+								13 button (botón) (disabled) Adelante ID: view_1002
+								14 button (botón) Volver a cargar ID: view_1003
+								15 group (grupo)
+									16 button (botón) No es seguro ID: view_1011
+									17 text field (editar) (settable, string) Barra de direcciones y de búsqueda Description: Pregunta a Google o escribe una URL Value: 10.38.8.100/videojsHLS/indexABR.html ID: view_1012
+									18 pane (región)
+										253 button (botón) Añadir esta pestaña a marcadores
+								20 pane (región)
+									21 button (botón) Extensiones ID: view_1006
+								22 pane (región)
+								23 pane (región)
+									24 button (botón) Descargas
+								281 button (botón) Controla tu música, tus vídeos y más
+								25 button (botón) Francisco ID: view_1018
+								26 button (botón) Chrome ID: view_1007
+						27 pane (región)
+							28 pane (región)
+								29 pane (región)
+								254 document (documento) HLS con ABR con Video.js Value: http://10.38.8.100/videojsHLS/indexABR.html ID: RootWebArea
+									271 group (grupo)
+									255 group (principal)
+										256 hyperlink (vínculo) Practica 5 Value: http://10.38.8.100/
+										257 text (título) HLS con ABR con Video.js
+										258 text (texto) Fuente servida por Wowza:
+										272 text (texto) http://10.38.8.100:1935/abr/smil:conejo.smil/playlist.m3u8
+										273 group (región) Video Player ID: my-video
+											259 pane (aplicación) ID: my-video_html5_api
+											274 group (grupo)
+											283 button (botón) Pause Description: Pause
+												284 group (grupo)
+											285 button (botón) Mute Description: Mute
+												286 group (grupo)
+											287 group (grupo)
+												288 slider (control deslizante) (settable, float) Volume Level Value: 100
+											289 group (grupo)
+												290 slider (control deslizante) (settable, float) Progress Bar Value: 0.949999988079071
+											291 text (texto) Remaining Time
+											292 group (grupo)
+												327 text (texto) 9:51
+											294 button (botón)
+												295 group (grupo)
+											296 button (botón) Picture-in-Picture Description: Picture-in-Picture
+												297 group (grupo)
+											298 button (botón) Fullscreen Description: Fullscreen
+												299 group (grupo)
+										260 button (botón) Reproducir / Pausar ID: pausar
+										261 text (título) Estado del reproductor
+										330 text (texto) { "evento": "timeupdate", "segundo": 5.54, "ancho": 640, "alto": 360, "calidadSeleccionada": 3, "niveles": [ { "indice": 0, "ancho": 212, "alto": 120, "bitrate": 302623 }, { "indice": 1, "ancho": 320, "alto": 180, "bitrate": 476257 }, { "indice": 2, "ancho": 476, "alto": 268, "bitrate": 776078 }, { "indice": 3, "ancho": 640, "alto": 360, "bitrate": 1125523 } ], "error": null }
+										263 group (detalles)
+											264 button (triángulo de revelación) Historial de reproduccion y cambios de calidad
+												265 text (texto) Historial de reproduccion y cambios de calidad
+										277 text (título) Ultimos fragmentos solicitados
+										321 text (texto) http://10.38.8.100:1935/abr/smil:conejo.smil/media_w964056772_b1125523_0.ts http://10.38.8.100:1935/abr/smil:conejo.smil/media_w964056772_b1125523_1.ts http://10.38.8.100:1935/abr/smil:conejo.smil/media_w964056772_b1125523_2.ts http://10.38.8.100:1935/abr/smil:conejo.smil/media_w964056772_b1125523_3.ts
+							30 pane (región)
+						31 pane (región)
+							32 pane (región)
+							33 pane (región) ID: view_21
+								34 tab (tabulación)
+									35 tab item (elemento de la pestaña) (selectable) Sesión 5 Contenido multimedia en la Web y servicios de Streaming ID: view_20
+										36 button (botón) Cerrar
+									56 tab item (elemento de la pestaña) (selectable) HLS con ABR con Video.js: reproducción de audio ID: view_20
+										282 button (botón) (disabled) Silenciar pestaña
+										57 button (botón) Cerrar
+								37 pane (región)
+							38 button (botón) Nueva pestaña
+							39 pane (región)
+						40 pane (región)
+
+Selected text: ```
+10.38.8.100/videojsHLS/indexABR.html
+```
+
+Note: Pay special attention to the content selected by the user. If the user asks a question or refers to the content they are looking at on-screen, they might be referring to the selected content (but they might be referring to something else that's visible, too).
+
+Focused element: 17 text field (editar) (settable, string) Barra de direcciones y de búsqueda Description: Pregunta a Google o escribe una URL Value: 10.38.8.100/videojsHLS/indexABR.html ID: view_1012
+
+Selected text: 10.38.8.100/videojsHLS/indexABR.html
+
+Document text:
+10.38.8.100/videojsHLS/indexABR.html

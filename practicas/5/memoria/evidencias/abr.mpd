@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MPD xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xmlns="urn:mpeg:dash:schema:mpd:2011"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xsi:schemaLocation="urn:mpeg:DASH:schema:MPD:2011 http://standards.iso.org/ittf/PubliclyAvailableStandards/MPEG-DASH_schema_files/DASH-MPD.xsd"
+     profiles="urn:mpeg:dash:profile:isoff-live:2011"
+     type="static"
+     publishTime="2026-12-09T16:24:26.278Z" 
+     mediaPresentationDuration="PT9M56.458S"
+     minBufferTime="PT1.5S">
+<ProgramInformation>
+    <Title>conejo.smil</Title>
+</ProgramInformation>
+<Location>http://10.38.8.100:1935/abr/smil:conejo.smil/manifest_w2011619615.mpd</Location>
+<Period id="0" start="PT0.0S">
+    <AdaptationSet id="0" group="1" mimeType="video/mp4" maxWidth="640" maxHeight="360" par="16:9" frameRate="24" segmentAlignment="true" startWithSAP="1" subsegmentAlignment="true" subsegmentStartsWithSAP="1">
+        <SegmentTemplate presentationTimeOffset="0" timescale="90000" media="segment_ctvideo_rid$RepresentationID$_cs$Time$_w2011619615_mpd.m4s" initialization="segment_ctvideo_rid$RepresentationID$_cinit_w2011619615_mpd.m4s">
+            <SegmentTimeline>
+                <S t="0" d="900000"/>
+                <S d="900000" r="57"/>
+                <S d="581220"/>
+            </SegmentTimeline>
+        </SegmentTemplate>
+        <Representation id="p0va0br170819" codecs="avc1.42400b" width="212" height="120" sar="1:1" bandwidth="170819" />
+        <Representation id="p0va0br344453" codecs="avc1.4d400c" width="320" height="180" sar="1:1" bandwidth="344453" />
+        <Representation id="p0va0br644274" codecs="avc1.4d4015" width="476" height="268" sar="1:1" bandwidth="644274" />
+        <Representation id="p0va0br993719" codecs="avc1.4d401e" width="640" height="360" sar="1:1" bandwidth="993719" />
+    </AdaptationSet>
+    <AdaptationSet id="1" group="2" mimeType="audio/mp4" lang="eng" segmentAlignment="true" startWithSAP="1" subsegmentAlignment="true" subsegmentStartsWithSAP="1">
+        <AudioChannelConfiguration schemeIdUri="urn:mpeg:dash:23003:3:audio_channel_configuration:2011" value="2"/>
+        <SegmentTemplate presentationTimeOffset="0" timescale="48000" media="segment_ctaudio_rid$RepresentationID$_cs$Time$_w2011619615_mpd.m4s" initialization="segment_ctaudio_rid$RepresentationID$_cinit_w2011619615_mpd.m4s">
+            <SegmentTimeline>
+                <S t="0" d="480240"/>
+                <S d="480288"/>
+                <S d="479232"/>
+                <S d="480240" r="1"/>
+                <S d="480288"/>
+                <S d="479232"/>
+                <S d="480240" r="1"/>
+                <S d="480288"/>
+                <S d="479232"/>
+                <S d="480240" r="1"/>
+                <S d="480288"/>
+                <S d="479232"/>
+                <S d="480240" r="1"/>
+                <S d="480288"/>
+                <S d="479232"/>
+                <S d="480240" r="1"/>
+                <S d="480288"/>
+                <S d="479232"/>
+                <S d="480240" r="1"/>
+                <S d="480288"/>
+                <S d="479232"/>
+                <S d="480240" r="1"/>
+                <S d="480288"/>
+                <S d="479232"/>
+                <S d="480240" r="1"/>
+                <S d="480288"/>
+                <S d="479232"/>
+                <S d="480240" r="1"/>
+                <S d="480288"/>
+                <S d="479232"/>
+                <S d="480240" r="1"/>
+                <S d="480288"/>
+                <S d="479232"/>
+                <S d="480240" r="1"/>
+                <S d="480288"/>
+                <S d="479232"/>
+                <S d="480240" r="1"/>
+                <S d="480288"/>
+                <S d="479232"/>
+                <S d="480240" r="1"/>
+                <S d="480288"/>
+                <S d="479232"/>
+                <S d="480240" r="1"/>
+                <S d="480288"/>
+                <S d="479232"/>
+                <S d="310272"/>
+            </SegmentTimeline>
+        </SegmentTemplate>
+        <Representation id="p0aa0br131804" codecs="mp4a.40.2" audioSamplingRate="48000" bandwidth="131804">
+        </Representation>
+    </AdaptationSet>
+</Period>
+</MPD>

@@ -1,0 +1,20 @@
+ Notifications 5
+ Clear
+ERROR
+WARNING
+SUGGESTION
+00:41
+ERROR
+[Error 25] http://10.38.8.100:1935/abr/smil:conejo.smil/manifest.mpd is not available
+00:41
+WARNING
+[63008][HTTPLoader] Request timeout: non-computable download size
+00:31
+WARNING
+[52506][HTTPLoader] Request timeout: non-computable download size
+00:20
+WARNING
+[42003][HTTPLoader] Request timeout: non-computable download size
+00:10
+WARNING
+[31499][HTTPLoader] Request timeout: non-computable download size

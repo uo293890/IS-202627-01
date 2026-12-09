@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MPD xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xmlns="urn:mpeg:dash:schema:mpd:2011"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xsi:schemaLocation="urn:mpeg:DASH:schema:MPD:2011 http://standards.iso.org/ittf/PubliclyAvailableStandards/MPEG-DASH_schema_files/DASH-MPD.xsd"
+     profiles="urn:mpeg:dash:profile:isoff-live:2011"
+     type="static"
+     publishTime="2026-12-09T16:24:25.808Z" 
+     mediaPresentationDuration="PT1M0.14S"
+     minBufferTime="PT1.5S">
+<ProgramInformation>
+    <Title>sample.mp4</Title>
+</ProgramInformation>
+<Location>http://10.38.8.100:1935/videodemanda/mp4:sample.mp4/manifest_w1236459224.mpd</Location>
+<Period id="0" start="PT0.0S">
+    <AdaptationSet id="0" group="1" mimeType="video/mp4" width="640" height="360" par="16:9" frameRate="24000/1001" segmentAlignment="true" startWithSAP="1" subsegmentAlignment="true" subsegmentStartsWithSAP="1">
+        <SegmentTemplate presentationTimeOffset="0" timescale="90000" media="segment_ctvideo_rid$RepresentationID$_cs$Time$_w1236459224_mpd.m4s" initialization="segment_ctvideo_rid$RepresentationID$_cinit_w1236459224_mpd.m4s">
+            <SegmentTimeline>
+                <S t="0" d="960030"/>
+                <S d="959940"/>
+                <S d="960030"/>
+                <S d="720000"/>
+                <S d="960030"/>
+                <S d="852570"/>
+            </SegmentTimeline>
+        </SegmentTemplate>
+        <Representation id="p0va0br612178" codecs="avc1.42e01e" sar="1:1" bandwidth="612178" />
+    </AdaptationSet>
+    <AdaptationSet id="1" group="2" mimeType="audio/mp4" lang="eng" segmentAlignment="true" startWithSAP="1" subsegmentAlignment="true" subsegmentStartsWithSAP="1">
+        <AudioChannelConfiguration schemeIdUri="urn:mpeg:dash:23003:3:audio_channel_configuration:2011" value="2"/>
+        <SegmentTemplate presentationTimeOffset="0" timescale="22050" media="segment_ctaudio_rid$RepresentationID$_cs$Time$_w1236459224_mpd.m4s" initialization="segment_ctaudio_rid$RepresentationID$_cinit_w1236459224_mpd.m4s">
+            <SegmentTimeline>
+                <S t="0" d="235516"/>
+                <S d="234502"/>
+                <S d="235516"/>
+                <S d="176135"/>
+                <S d="235516"/>
+                <S d="208902"/>
+            </SegmentTimeline>
+        </SegmentTemplate>
+        <Representation id="p0aa0br65075" codecs="mp4a.40.2" audioSamplingRate="22050" bandwidth="65075">
+        </Representation>
+    </AdaptationSet>
+</Period>
+</MPD>

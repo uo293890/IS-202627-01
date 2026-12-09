@@ -1,0 +1,206 @@
+[
+  {
+    "archivo": "big_buck_bunny.webm",
+    "programs": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "vp8",
+        "profile": "0",
+        "codec_type": "video",
+        "width": 640,
+        "height": 360,
+        "level": -99
+      },
+      {
+        "index": 1,
+        "codec_name": "vorbis",
+        "codec_type": "audio"
+      }
+    ],
+    "format": {
+      "duration": "61.509000",
+      "size": "5071076",
+      "bit_rate": "659555"
+    }
+  },
+  {
+    "archivo": "big_buck_bunny.mp4",
+    "programs": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "bit_rate": "65075"
+      },
+      {
+        "index": 1,
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 640,
+        "height": 360,
+        "level": 30,
+        "bit_rate": "612177"
+      },
+      {
+        "index": 2,
+        "codec_type": "data",
+        "bit_rate": "45858"
+      },
+      {
+        "index": 3,
+        "codec_type": "data",
+        "bit_rate": "5514"
+      }
+    ],
+    "format": {
+      "duration": "60.095011",
+      "size": "5510872",
+      "bit_rate": "733621"
+    }
+  },
+  {
+    "archivo": "big_buck_bunny.ogv",
+    "programs": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_type": "data"
+      },
+      {
+        "index": 1,
+        "codec_name": "theora",
+        "codec_type": "video",
+        "width": 640,
+        "height": 360,
+        "level": -99
+      },
+      {
+        "index": 2,
+        "codec_name": "vorbis",
+        "codec_type": "audio",
+        "bit_rate": "96000"
+      }
+    ],
+    "format": {
+      "duration": "60.708333",
+      "size": "4654162",
+      "bit_rate": "613314"
+    }
+  },
+  {
+    "archivo": "conejo_1100.mp4",
+    "programs": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "profile": "Main",
+        "codec_type": "video",
+        "width": 640,
+        "height": 360,
+        "level": 30,
+        "bit_rate": "993719"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "bit_rate": "131804"
+      }
+    ],
+    "format": {
+      "duration": "596.458330",
+      "size": "84440708",
+      "bit_rate": "1132561"
+    }
+  },
+  {
+    "archivo": "conejo_300.mp4",
+    "programs": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 212,
+        "height": 120,
+        "level": 11,
+        "bit_rate": "170819"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "bit_rate": "131804"
+      }
+    ],
+    "format": {
+      "duration": "596.457729",
+      "size": "22979003",
+      "bit_rate": "308206"
+    }
+  },
+  {
+    "archivo": "conejo_450.mp4",
+    "programs": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "profile": "Main",
+        "codec_type": "video",
+        "width": 320,
+        "height": 180,
+        "level": 12,
+        "bit_rate": "344453"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "bit_rate": "131804"
+      }
+    ],
+    "format": {
+      "duration": "596.458330",
+      "size": "36036582",
+      "bit_rate": "483340"
+    }
+  },
+  {
+    "archivo": "conejo_750.mp4",
+    "programs": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "profile": "Main",
+        "codec_type": "video",
+        "width": 476,
+        "height": 268,
+        "level": 21,
+        "bit_rate": "644274"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "bit_rate": "131804"
+      }
+    ],
+    "format": {
+      "duration": "596.458330",
+      "size": "58388880",
+      "bit_rate": "783141"
+    }
+  }
+]

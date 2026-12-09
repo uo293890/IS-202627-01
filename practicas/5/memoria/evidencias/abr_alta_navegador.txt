@@ -1,0 +1,57 @@
+Practica 5
+HLS con ABR con Video.js
+
+Fuente servida por Wowza:
+
+http://10.38.8.100:1935/abr/smil:conejo.smil/playlist.m3u8
+Pause
+Mute
+Loaded: 20.12%
+Remaining Time 
+-9:08
+360p
+Picture-in-Picture
+Fullscreen
+Reproducir / Pausar
+Estado del reproductor
+{
+  "evento": "timeupdate",
+  "segundo": 48.84,
+  "ancho": 640,
+  "alto": 360,
+  "calidadSeleccionada": 3,
+  "niveles": [
+    {
+      "indice": 0,
+      "ancho": 212,
+      "alto": 120,
+      "bitrate": 302623
+    },
+    {
+      "indice": 1,
+      "ancho": 320,
+      "alto": 180,
+      "bitrate": 476257
+    },
+    {
+      "indice": 2,
+      "ancho": 476,
+      "alto": 268,
+      "bitrate": 776078
+    },
+    {
+      "indice": 3,
+      "ancho": 640,
+      "alto": 360,
+      "bitrate": 1125523
+    }
+  ],
+  "error": null
+}
+Historial de reproduccion y cambios de calidad
+Ultimos fragmentos solicitados
+http://10.38.8.100:1935/abr/smil:conejo.smil/media_w795482517_b1125523_5.ts
+http://10.38.8.100:1935/abr/smil:conejo.smil/media_w795482517_b1125523_6.ts
+http://10.38.8.100:1935/abr/smil:conejo.smil/media_w795482517_b1125523_7.ts
+http://10.38.8.100:1935/abr/smil:conejo.smil/media_w795482517_b1125523_8.ts
+http://10.38.8.100:1935/abr/smil:conejo.smil/media_w795482517_b1125523_9.ts

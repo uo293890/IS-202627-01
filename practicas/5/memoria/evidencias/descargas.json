@@ -1,0 +1,14 @@
+[
+  {
+    "archivo": "VideosHTML5.zip",
+    "url": "http://www.atc.uniovi.es/grado/4is/VideosHTML5.zip",
+    "bytes": 17680287,
+    "sha256": "b1dc9f0b66d4f1a16b98e2afaf3a1d454ebbbb29f53b9dfbd5ddf358b0543935"
+  },
+  {
+    "archivo": "VideosABR.zip",
+    "url": "http://www.atc.uniovi.es/grado/4is/VideosABR.zip",
+    "bytes": 201845613,
+    "sha256": "94a2224927d6291cdb921f6927fe40241c0a81ee4dd61ef54f8c7e63aa2aa0e1"
+  }
+]

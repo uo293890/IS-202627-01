@@ -1,0 +1,16 @@
+{
+  "reinicio_contenedor": "docker stop; espera a eliminacion automatica; nuevo docker run",
+  "hashes": {
+    "wowza/content/conejo.smil": "429cb72053f9dcf2200df58becc0b612679e6d79b2fee1855f55ba21e958a42f",
+    "wowza/content/cam.stream": "cb420bbf5e70eceab29bef6d5ceb3eb46ebaafb31fe065847c452f9ea955d085",
+    "wowza/conf/StartupStreams.xml": "568d8aac0c74958ac5107bfa88e581e22e87e05c2008c7f855fbcf49aac90dd2",
+    "wowza/conf/videodemanda/Application.xml": "aa6cef320361542dcbd1fcf8c0f6adbbd1d10091af9c04f6434599b0141010dd",
+    "wowza/conf/envivo/Application.xml": "5e39bb404d153eece1fcb2847b17f8fc2c1345192a7c24a8994becbb31194968",
+    "wowza/conf/abr/Application.xml": "6c6b049839fee3930c66f0ce6fcfce1dfe7e629a4531d1950d7722d9fbac19e8"
+  },
+  "http_despues": {
+    "vod": 200,
+    "abr": 200
+  },
+  "coinciden_con_configuracion_previa": true
+}

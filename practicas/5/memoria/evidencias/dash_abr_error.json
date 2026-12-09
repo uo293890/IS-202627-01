@@ -1,0 +1,114 @@
+{
+  "error": {
+    "code": 27,
+    "message": "http://10.38.8.100:1935/abr/smil:conejo.smil/segment_ctvideo_ridp0va0br993719_cs900000_w1604072026_mpd.m4s is not available",
+    "data": {
+      "request": {
+        "action": "download",
+        "startTime": 10,
+        "mediaStartTime": 10,
+        "mediaType": "video",
+        "mediaInfo": {
+          "id": 0,
+          "index": 0,
+          "type": "video",
+          "streamInfo": {
+            "id": "0",
+            "index": 0,
+            "start": 0,
+            "duration": 596.458,
+            "manifestInfo": {
+              "dvrWindowSize": null,
+              "loadedTime": "2026-12-09T16:19:34.555Z",
+              "availableFrom": "2026-12-09T16:19:34.555Z",
+              "minBufferTime": 1.5,
+              "duration": 596.458,
+              "isDynamic": false,
+              "maxFragmentDuration": null,
+              "serviceDescriptions": [],
+              "protocol": "DASH"
+            },
+            "isLast": true
+          },
+          "representationCount": 4,
+          "labels": [],
+          "lang": "",
+          "viewpointsWithSchemeIdUri": [],
+          "accessibility": [],
+          "accessibilitiesWithSchemeIdUri": [],
+          "audioChannelConfiguration": [],
+          "audioChannelConfigurationsWithSchemeIdUri": [],
+          "roles": [],
+          "rolesWithSchemeIdUri": [],
+          "codec": "video/mp4;codecs=\"avc1.42400b\"",
+          "mimeType": "video/mp4",
+          "contentProtection": null,
+          "isText": false,
+          "KID": null,
+          "bitrateList": [
+            {
+              "bandwidth": 170819,
+              "width": 212,
+              "height": 120,
+              "scanType": null,
+              "id": "p0va0br170819"
+            },
+            {
+              "bandwidth": 344453,
+              "width": 320,
+              "height": 180,
+              "scanType": null,
+              "id": "p0va0br344453"
+            },
+            {
+              "bandwidth": 644274,
+              "width": 476,
+              "height": 268,
+              "scanType": null,
+              "id": "p0va0br644274"
+            },
+            {
+              "bandwidth": 993719,
+              "width": 640,
+              "height": 360,
+              "scanType": null,
+              "id": "p0va0br993719"
+            }
+          ],
+          "isFragmented": true,
+          "isEmbedded": false,
+          "selectionPriority": 1,
+          "supplementalProperties": {},
+          "supplementalPropertiesAsArray": [],
+          "essentialProperties": {},
+          "essentialPropertiesAsArray": [],
+          "segmentAlignment": true,
+          "subSegmentAlignment": true
+        },
+        "type": "MediaSegment",
+        "duration": 10,
+        "timescale": 90000,
+        "url": "http://10.38.8.100:1935/abr/smil:conejo.smil/segment_ctvideo_ridp0va0br993719_cs900000_w1604072026_mpd.m4s",
+        "serviceLocation": "http://10.38.8.100:1935/abr/smil:conejo.smil/",
+        "requestStartDate": "2026-12-09T16:19:38.048Z",
+        "firstByteDate": "2026-12-09T16:19:35.028Z",
+        "requestEndDate": "2026-12-09T16:19:38.053Z",
+        "quality": 3,
+        "index": 1,
+        "availabilityStartTime": "2026-12-09T16:19:34.555Z",
+        "availabilityEndTime": null,
+        "bytesLoaded": null,
+        "bytesTotal": null,
+        "delayLoadingTime": 1796833175028,
+        "responseType": "arraybuffer",
+        "representationId": "p0va0br993719",
+        "availabilityTimeComplete": true,
+        "adaptationIndex": 0,
+        "queryParams": {},
+        "fileLoaderType": "xhr_loader"
+      },
+      "response": {}
+    }
+  },
+  "type": "error"
+}

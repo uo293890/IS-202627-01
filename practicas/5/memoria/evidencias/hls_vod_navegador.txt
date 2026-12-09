@@ -1,0 +1,29 @@
+Practica 5
+HLS con Video.js
+
+Fuente servida por Wowza:
+
+http://10.38.8.100:1935/videodemanda/mp4:sample.mp4/playlist.m3u8
+Pause
+Mute
+Loaded: 70.95%
+Remaining Time 
+-0:55
+Picture-in-Picture
+Fullscreen
+Reproducir / Pausar
+Estado del reproductor
+{
+  "evento": "timeupdate",
+  "segundo": 5.79,
+  "ancho": 640,
+  "alto": 360,
+  "niveles": [],
+  "error": null
+}
+Historial de reproduccion y cambios de calidad
+Ultimos fragmentos solicitados
+http://10.38.8.100:1935/videodemanda/mp4:sample.mp4/media_w316247487_0.ts
+http://10.38.8.100:1935/videodemanda/mp4:sample.mp4/media_w316247487_1.ts
+http://10.38.8.100:1935/videodemanda/mp4:sample.mp4/media_w316247487_2.ts
+http://10.38.8.100:1935/videodemanda/mp4:sample.mp4/media_w316247487_3.ts

@@ -1,0 +1,151 @@
+Window: "HLS con ABR con Video.js - Google Chrome", App: chrome.exe.
+	0 window (ventana) HLS con ABR con Video.js - Google Chrome Secondary Actions: Raise
+		1 pane (panel) (disabled)
+		2 pane (región) HLS con ABR con Video.js: reproducción de audio - Google Chrome
+			3 pane (región)
+				4 pane (región)
+					372 pane (región)
+						373 button (botón) Minimizar ID: view_1
+						374 button (botón) Maximizar ID: view_2
+						375 button (botón) Cerrar ID: view_4
+					9 pane (región)
+						10 pane (región)
+							376 toolbar (barra de herramientas) ID: view_1000
+								377 button (botón) Volver ID: view_1001
+								378 button (botón) (disabled) Adelante ID: view_1002
+								379 button (botón) Volver a cargar ID: view_1003
+								380 group (grupo)
+									381 button (botón) No es seguro ID: view_1011
+									17 text field (editar) (settable, string) Barra de direcciones y de búsqueda Description: Pregunta a Google o escribe una URL Value: 10.38.8.100/videojsHLS/indexABR.html ID: view_1012
+									382 pane (región)
+										383 button (botón) Añadir esta pestaña a marcadores
+								384 pane (región)
+									385 button (botón) Extensiones ID: view_1006
+								386 pane (región)
+								387 pane (región)
+									388 button (botón) Descargas
+								389 button (botón) Controla tu música, tus vídeos y más
+								390 button (botón) Francisco ID: view_1018
+								391 button (botón) Chrome ID: view_1007
+						27 pane (región)
+							28 pane (región)
+								29 pane (región)
+								254 document (documento) HLS con ABR con Video.js Value: http://10.38.8.100/videojsHLS/indexABR.html ID: RootWebArea
+									392 group (grupo)
+									393 group (principal)
+										394 hyperlink (vínculo) Practica 5 Value: http://10.38.8.100/
+										395 text (título) HLS con ABR con Video.js
+										396 text (texto) Fuente servida por Wowza:
+										397 text (texto) http://10.38.8.100:1935/abr/smil:conejo.smil/playlist.m3u8
+										273 group (región) Video Player ID: my-video
+											259 pane (aplicación) ID: my-video_html5_api
+											274 group (grupo)
+											283 button (botón) Pause Description: Pause
+												284 group (grupo)
+											285 button (botón) Mute Description: Mute
+												286 group (grupo)
+											287 group (grupo)
+												288 slider (control deslizante) (settable, float) Volume Level Value: 100
+											289 group (grupo)
+												290 slider (control deslizante) (settable, float) Progress Bar Value: 5.28000020980835
+											291 text (texto) Remaining Time
+											292 group (grupo)
+												440 text (texto) 9:25
+											294 button (botón)
+												295 group (grupo)
+											296 button (botón) Picture-in-Picture Description: Picture-in-Picture
+												297 group (grupo)
+											298 button (botón) Fullscreen Description: Fullscreen
+												299 group (grupo)
+										398 button (botón) Reproducir / Pausar ID: pausar
+										399 text (título) Estado del reproductor
+										442 text (texto) { "evento": "timeupdate", "segundo": 31.47, "ancho": 640, "alto": 360, "calidadSeleccionada": 3, "niveles": [ { "indice": 0, "ancho": 212, "alto": 120, "bitrate": 302623 }, { "indice": 1, "ancho": 320, "alto": 180, "bitrate": 476257 }, { "indice": 2, "ancho": 476, "alto": 268, "bitrate": 776078 }, { "indice": 3, "ancho": 640, "alto": 360, "bitrate": 1125523 } ], "error": null }
+										401 group (detalles)
+											402 button (triángulo de revelación) Historial de reproduccion y cambios de calidad
+												403 text (texto) Historial de reproduccion y cambios de calidad
+										404 text (título) Ultimos fragmentos solicitados
+										425 text (texto) http://10.38.8.100:1935/abr/smil:conejo.smil/media_w964056772_b1125523_3.ts http://10.38.8.100:1935/abr/smil:conejo.smil/media_w964056772_b1125523_4.ts http://10.38.8.100:1935/abr/smil:conejo.smil/media_w964056772_b1125523_5.ts http://10.38.8.100:1935/abr/smil:conejo.smil/media_w964056772_b1125523_6.ts http://10.38.8.100:1935/abr/smil:conejo.smil/media_w964056772_b1125523_7.ts
+							406 pane (región)
+						407 pane (región)
+							408 pane (región)
+							409 pane (región) ID: view_21
+								410 tab (tabulación)
+									411 tab item (elemento de la pestaña) (selectable) Sesión 5 Contenido multimedia en la Web y servicios de Streaming ID: view_20
+										412 button (botón) Cerrar
+									413 tab item (elemento de la pestaña) (selectable) HLS con ABR con Video.js: reproducción de audio ID: view_20
+										414 button (botón) (disabled) Silenciar pestaña
+										415 button (botón) Cerrar
+								416 pane (región)
+							417 button (botón) Nueva pestaña
+							418 pane (región)
+						40 pane (región)
+
+Selected text: ```
+10.38.8.100/videojsHLS/indexABR.html
+```
+
+Note: Pay special attention to the content selected by the user. If the user asks a question or refers to the content they are looking at on-screen, they might be referring to the selected content (but they might be referring to something else that's visible, too).
+
+Focused element: 17 text field (editar) (settable, string) Barra de direcciones y de búsqueda Description: Pregunta a Google o escribe una URL Value: 10.38.8.100/videojsHLS/indexABR.html ID: view_1012
+
+Selected text: 10.38.8.100/videojsHLS/indexABR.html
+
+Document text:
+￼
+Practica 5
+HLS con ABR con Video.js
+Fuente servida por Wowza:
+http://10.38.8.100:1935/abr/smil:conejo.smil/playlist.m3u8
+￼
+￼
+Pause
+Mute
+Volume Level
+Progress Bar
+Remaining Time 9:25
+￼
+Picture-in-Picture
+Fullscreen
+Reproducir / Pausar
+Estado del reproductor
+{
+  "evento": "timeupdate",
+  "segundo": 31.47,
+  "ancho": 640,
+  "alto": 360,
+  "calidadSeleccionada": 3,
+  "niveles": [
+    {
+      "indice": 0,
+      "ancho": 212,
+      "alto": 120,
+      "bitrate": 302623
+    },
+    {
+      "indice": 1,
+      "ancho": 320,
+      "alto": 180,
+      "bitrate": 476257
+    },
+    {
+      "indice": 2,
+      "ancho": 476,
+      "alto": 268,
+      "bitrate": 776078
+    },
+    {
+      "indice": 3,
+      "ancho": 640,
+      "alto": 360,
+      "bitrate": 1125523
+    }
+  ],
+  "error": null
+}
+Historial de reproduccion y cambios de calidad
+Ultimos fragmentos solicitados
+http://10.38.8.100:1935/abr/smil:conejo.smil/media_w964056772_b1125523_3.ts
+http://10.38.8.100:1935/abr/smil:conejo.smil/media_w964056772_b1125523_4.ts
+http://10.38.8.100:1935/abr/smil:conejo.smil/media_w964056772_b1125523_5.ts
+http://10.38.8.100:1935/abr/smil:conejo.smil/media_w964056772_b1125523_6.ts
+http://10.38.8.100:1935/abr/smil:conejo.smil/media_w964056772_b1125523_7.ts

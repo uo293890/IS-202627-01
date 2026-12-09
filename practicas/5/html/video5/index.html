@@ -1,0 +1,8 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Vídeo HTML5: Big Buck Bunny</title><link rel="stylesheet" href="../estilo.css"></head>
+<body><main><a href="../">Práctica 5</a><h1>Vídeo HTML5 nativo</h1><p>El navegador selecciona una de las fuentes disponibles. Los botones permiten comprobar cada formato por separado.</p>
+<video id="video" width="640" height="360" controls preload="metadata" poster="big-buck-bunny-poster.png">
+<source src="big_buck_bunny.mp4" type="video/mp4"><source src="big_buck_bunny.webm" type="video/webm"><source src="big_buck_bunny.ogv" type="video/ogg">
+<a href="big_buck_bunny.mp4"><img src="big-buck-bunny-poster.png" alt="Descargar Big Buck Bunny para reproducirlo externamente"></a></video>
+<p><button data-source="mp4">Probar MP4</button><button data-source="webm">Probar WebM</button><button data-source="ogv">Probar Ogg</button><button id="avanzar">Avanzar a 40 segundos</button></p>
+<pre id="estado" aria-live="polite">Esperando metadatos…</pre><h2>Soporte anunciado por este navegador</h2><table><thead><tr><th>Contenedor</th><th>canPlayType</th></tr></thead><tbody id="compatibilidad"></tbody></table>
+<p><a href="videojs.html">Comparar con Video.js</a></p><script src="nativo.js"></script></main></body></html>

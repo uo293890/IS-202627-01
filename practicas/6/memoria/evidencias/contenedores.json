@@ -1,0 +1,52 @@
+[
+  {
+    "nombre": "/prosody",
+    "imagen": "unclev/prosody-docker-extended:0.10",
+    "estado": "running",
+    "redes": [
+      "pruebas"
+    ],
+    "volumenes": [
+      {
+        "origen": "/home/uo293890/repositorio_practicas/practicas/6/prosody/etc/prosody",
+        "destino": "/etc/prosody",
+        "lectura_escritura": true
+      },
+      {
+        "origen": "/home/uo293890/repositorio_practicas/practicas/6/prosody/data",
+        "destino": "/var/lib/prosody",
+        "lectura_escritura": true
+      },
+      {
+        "origen": "/var/snap/docker/common/var-lib-docker/volumes/b6cee60a3721a9beaa44bf7c19f3d4f137aeacd6537d96189daa43c76bbc41eb/_data",
+        "destino": "/var/log/prosody",
+        "lectura_escritura": true
+      },
+      {
+        "origen": "/var/snap/docker/common/var-lib-docker/volumes/bae647eaa18dab4a3400fc63c194c93e0cca4281fee13a0d95e0cb3867d6bd29/_data",
+        "destino": "/usr/lib/prosody/modules-community",
+        "lectura_escritura": true
+      },
+      {
+        "origen": "/var/snap/docker/common/var-lib-docker/volumes/a45a90e7eb247e3d43e84d9153e6ca02e83d6be44f94e8683ab80afcccd083e4/_data",
+        "destino": "/usr/lib/prosody/modules-custom",
+        "lectura_escritura": true
+      }
+    ]
+  },
+  {
+    "nombre": "/bot-xmpp",
+    "imagen": "is6-bot:1.0",
+    "estado": "running",
+    "redes": [
+      "pruebas"
+    ],
+    "volumenes": [
+      {
+        "origen": "/home/uo293890/repositorio_practicas/practicas/6/prosody/etc/prosody/certs/ingserv99.crt",
+        "destino": "/certs/ingserv99.crt",
+        "lectura_escritura": false
+      }
+    ]
+  }
+]

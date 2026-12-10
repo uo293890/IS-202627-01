@@ -1,0 +1,39 @@
+{
+  "fecha": "2026-12-10T14:57:18.062138+00:00",
+  "cuentas_propias": true,
+  "servidores": [
+    "gw.xmpp.jp",
+    "jabber.hot-chilli.net"
+  ],
+  "tls": {
+    "uo293890_is6@xmpp.jp/verificacion": {
+      "version": "TLSv1.3",
+      "certificado_verificado": true,
+      "hostname_verificado": true
+    },
+    "uo293890_is6@jabber.hot-chilli.net/verificacion": {
+      "version": "TLSv1.3",
+      "certificado_verificado": true,
+      "hostname_verificado": true
+    }
+  },
+  "roster": {
+    "uo293890_is6@xmpp.jp": "both",
+    "uo293890_is6@jabber.hot-chilli.net": "both"
+  },
+  "intercambios": [
+    {
+      "origen": "uo293890_is6@xmpp.jp/verificacion",
+      "destino": "uo293890_is6@jabber.hot-chilli.net",
+      "cuerpo": "Hola desde XMPP.JP. Prueba P6 b8411b3c.",
+      "xml": "<message to=\"uo293890_is6@jabber.hot-chilli.net\" xml:lang=\"en\" from=\"uo293890_is6@xmpp.jp/verificacion\" id=\"0084ab601a754d3cb16a0d143a4a3c91\" type=\"chat\"><body>Hola desde XMPP.JP. Prueba P6 b8411b3c.</body></message>"
+    },
+    {
+      "origen": "uo293890_is6@jabber.hot-chilli.net/verificacion",
+      "destino": "uo293890_is6@xmpp.jp",
+      "cuerpo": "Respuesta desde Hot-Chilli. Prueba P6 b8411b3c.",
+      "xml": "<message xml:lang=\"en\" to=\"uo293890_is6@xmpp.jp\" from=\"uo293890_is6@jabber.hot-chilli.net/verificacion\" type=\"chat\" id=\"8882ad4ebfda42bf94d108896fe4f20f\"><body>Respuesta desde Hot-Chilli. Prueba P6 b8411b3c.</body></message>"
+    }
+  ],
+  "resultado": "OK"
+}

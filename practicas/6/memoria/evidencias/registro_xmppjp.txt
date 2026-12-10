@@ -1,0 +1,19 @@
+XMPP.JP
+Registration complete!
+
+Your XMPP/Jabber account was successfully created.
+
+Your JID is uo293890_is6@xmpp.jp
+
+Log in with the web client
+Log in with an XMPP client
+Tweet your JID!
+
+Hint
+
+Unlike email, with XMPP you don't have to worry about spam.
+
+You can block spam completely.
+
+Spam blocking settings
+© 2008-2026 XMPP Japan Project

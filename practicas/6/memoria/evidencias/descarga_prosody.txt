@@ -1,0 +1,37 @@
+0.10: Pulling from unclev/prosody-docker-extended
+54f700743882: Pulling fs layer
+35b42117c431: Pulling fs layer
+ad9c569a8d98: Pulling fs layer
+293b44f45162: Pulling fs layer
+0c175077525d: Pulling fs layer
+af974fc95e36: Pulling fs layer
+170a840f43db: Pulling fs layer
+3cb5aee783c9: Pulling fs layer
+1750fff36165: Pulling fs layer
+b0e96c85189c: Pulling fs layer
+ac456b41e72c: Pulling fs layer
+ac456b41e72c: Download complete
+ad9c569a8d98: Download complete
+293b44f45162: Download complete
+0c175077525d: Download complete
+af974fc95e36: Download complete
+170a840f43db: Download complete
+3cb5aee783c9: Download complete
+1750fff36165: Download complete
+b0e96c85189c: Download complete
+54f700743882: Download complete
+35b42117c431: Download complete
+35b42117c431: Pull complete
+ad9c569a8d98: Pull complete
+293b44f45162: Pull complete
+0c175077525d: Pull complete
+af974fc95e36: Pull complete
+170a840f43db: Pull complete
+3cb5aee783c9: Pull complete
+1750fff36165: Pull complete
+b0e96c85189c: Pull complete
+ac456b41e72c: Pull complete
+54f700743882: Pull complete
+Digest: sha256:4b835061eb5d5d13a1b3da7cda0b1f9573a7e221a0fe5e74b3087271f864a4a2
+Status: Downloaded newer image for unclev/prosody-docker-extended:0.10
+docker.io/unclev/prosody-docker-extended:0.10

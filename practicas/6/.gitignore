@@ -1,0 +1,12 @@
+.cache/
+.env
+__pycache__/
+.venv/
+prosody/data/
+prosody/etc/prosody/certs/*
+!prosody/etc/prosody/certs/.gitkeep
+*.key
+*.pem
+*.password
+*.pcap
+*.pcapng

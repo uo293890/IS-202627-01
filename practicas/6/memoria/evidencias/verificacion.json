@@ -1,0 +1,102 @@
+{
+  "fecha": "2026-12-10T14:27:50.963804+00:00",
+  "slixmpp": "1.8.6",
+  "tls": {
+    "uo293890@ingserv99/pruebas": {
+      "version": "TLSv1.2",
+      "certificado_verificado": true,
+      "hostname_verificado": true
+    },
+    "companero@ingserv99/pruebas": {
+      "version": "TLSv1.2",
+      "certificado_verificado": true,
+      "hostname_verificado": true
+    },
+    "bot@ingserv99/pruebas": {
+      "version": "TLSv1.2",
+      "certificado_verificado": true,
+      "hostname_verificado": true
+    }
+  },
+  "roster": {
+    "alumno": "both",
+    "companero": "both"
+  },
+  "presencia": [
+    {
+      "estado": "Disponible",
+      "show": "",
+      "status": "",
+      "xml": "<presence id=\"758d2b51a55343d896a38d69a0a280a0\" to=\"companero@ingserv99\" xml:lang=\"en\" from=\"uo293890@ingserv99/pruebas\"><delay xmlns=\"urn:xmpp:delay\" from=\"ingserv99\" stamp=\"2026-12-10T14:27:51Z\" /></presence>"
+    },
+    {
+      "estado": "Hablador",
+      "show": "chat",
+      "status": "",
+      "xml": "<presence id=\"7167c40bd38b421c935e0dbc84a98315\" to=\"companero@ingserv99\" xml:lang=\"en\" from=\"uo293890@ingserv99/pruebas\"><show>chat</show></presence>"
+    },
+    {
+      "estado": "Ausente",
+      "show": "away",
+      "status": "",
+      "xml": "<presence id=\"7ba95bae9a7941418cfcc9d2c74f64a9\" to=\"companero@ingserv99\" xml:lang=\"en\" from=\"uo293890@ingserv99/pruebas\"><show>away</show></presence>"
+    },
+    {
+      "estado": "Ausencia extendida",
+      "show": "xa",
+      "status": "",
+      "xml": "<presence id=\"23c8da949e554745bf4b62752350f20a\" to=\"companero@ingserv99\" xml:lang=\"en\" from=\"uo293890@ingserv99/pruebas\"><show>xa</show></presence>"
+    },
+    {
+      "estado": "No molestar",
+      "show": "dnd",
+      "status": "Estoy en clase de practicas",
+      "xml": "<presence id=\"e0dc7aff66bf4dc488cb66c7bd0fe0b8\" to=\"companero@ingserv99\" xml:lang=\"en\" from=\"uo293890@ingserv99/pruebas\"><show>dnd</show><status>Estoy en clase de practicas</status></presence>"
+    }
+  ],
+  "chat": {
+    "cuerpo": "Hola, companero. Prueba real de XMPP.",
+    "origen": "uo293890@ingserv99/pruebas",
+    "destino": "companero@ingserv99/pruebas"
+  },
+  "xhtml_im": {
+    "body": "Mensaje en negrita y cursiva",
+    "xml": "<message type=\"chat\" to=\"companero@ingserv99/pruebas\" from=\"uo293890@ingserv99/pruebas\" id=\"735eaa373e2e4849b55e661c2342e36f\" xml:lang=\"en\"><body>Mensaje en negrita y cursiva</body><html xmlns=\"http://jabber.org/protocol/xhtml-im\"><body xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\"><p>Mensaje en <strong>negrita</strong> y <em>cursiva</em></p></body></html></message>"
+  },
+  "bot_inicial_sin_respuesta": true,
+  "eco": {
+    "respuesta": "¿Hola?",
+    "destino": "uo293890@ingserv99/pruebas",
+    "chatstate": "active"
+  },
+  "calculadora": [
+    {
+      "entrada": "=2**10",
+      "respuesta": "1024"
+    },
+    {
+      "entrada": "=2+3*4",
+      "respuesta": "14"
+    },
+    {
+      "entrada": "=1/0",
+      "respuesta": "Error: operacion no valida"
+    },
+    {
+      "entrada": "=__import__('os').environ.get('CLAVEBOT')",
+      "respuesta": "Error: solo se permiten numeros y operadores aritmeticos"
+    },
+    {
+      "entrada": "=2**1000000",
+      "respuesta": "Error: potencia demasiado grande"
+    }
+  ],
+  "sin_eco_para_normal_o_chatstate_vacio": true,
+  "chatstates": [
+    "active",
+    "composing",
+    "paused",
+    "inactive"
+  ],
+  "resultado": "OK"
+}

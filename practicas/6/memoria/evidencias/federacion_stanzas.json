@@ -1,0 +1,337 @@
+[
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:ietf:params:xml:ns:xmpp-bind\" id=\"59692415f9934c898aa790cfbc363b09\" type=\"set\"><ns1:bind><ns1:resource>verificacion</ns1:resource></ns1:bind></ns0:iq>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:ietf:params:xml:ns:xmpp-bind\" type=\"result\" id=\"59692415f9934c898aa790cfbc363b09\"><ns1:bind><ns1:jid>uo293890_is6@jabber.hot-chilli.net/verificacion</ns1:jid></ns1:bind></ns0:iq>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"acca2a89dbad4109af01989aa910a8e3\" xml:lang=\"en\" />"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"08ab8b4e02af419c8be52ed2f48e88d3\" type=\"get\"><ns1:query ver=\"\" /></ns0:iq>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" xmlns:ns1=\"vcard-temp:x:update\" from=\"uo293890_is6@jabber.hot-chilli.net/verificacion\" xml:lang=\"en\" id=\"acca2a89dbad4109af01989aa910a8e3\"><ns1:x><ns1:photo /></ns1:x></ns0:presence>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:xmpp:privilege:2\" from=\"jabber.hot-chilli.net\" to=\"uo293890_is6@jabber.hot-chilli.net/verificacion\"><ns1:privilege /></ns0:message>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:xmpp:delay\" to=\"uo293890_is6@jabber.hot-chilli.net\" from=\"jabber.hot-chilli.net\"><ns0:body>Hot-Chilli.im Jabber Server - Welcome to the Hot-Chilli Jabber Server, a public multi-domain Jabber/XMPP service. Please visit https://hot-chilli.im for more information about this server and its services.</ns0:body><ns1:delay from=\"jabber.hot-chilli.net\" stamp=\"2026-12-10T14:51:55Z\" /></ns0:message>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" to=\"uo293890_is6@jabber.hot-chilli.net/verificacion\" id=\"08ab8b4e02af419c8be52ed2f48e88d3\" type=\"result\"><ns1:query ver=\"1\" /></ns0:iq>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:ietf:params:xml:ns:xmpp-bind\" id=\"4b4e95db1ded47099d9dd78659a060bf\" type=\"set\"><ns1:bind><ns1:resource>verificacion</ns1:resource></ns1:bind></ns0:iq>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:ietf:params:xml:ns:xmpp-bind\" type=\"result\" id=\"4b4e95db1ded47099d9dd78659a060bf\"><ns1:bind><ns1:jid>uo293890_is6@xmpp.jp/verificacion</ns1:jid></ns1:bind></ns0:iq>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"250d9e0aaa68425daddac16a3a6d6936\" xml:lang=\"en\" />"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"0963fd0d0d1a40f89ec5d3407707a0c2\" type=\"get\"><ns1:query ver=\"\" /></ns0:iq>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" to=\"uo293890_is6@xmpp.jp/verificacion\" from=\"xmpp.jp\" type=\"headline\"><ns0:subject xml:lang=\"en\">New XMPP Web Client</ns0:subject><ns0:body xml:lang=\"en\">Hi, This is XMPP.JP Admin.\nWe just launched new XMPP Web Clinent \"inverse\".\nhttps://www.xmpp.jp/client\n\nPlease try it. Thanks.</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" xmlns:ns1=\"vcard-temp:x:update\" xml:lang=\"en\" to=\"uo293890_is6@xmpp.jp/verificacion\" from=\"uo293890_is6@xmpp.jp/verificacion\" id=\"250d9e0aaa68425daddac16a3a6d6936\"><ns1:x /></ns0:presence>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" xml:lang=\"en\" to=\"uo293890_is6@xmpp.jp/verificacion\" from=\"uo293890_is6@xmpp.jp\" type=\"result\" id=\"0963fd0d0d1a40f89ec5d3407707a0c2\"><ns1:query ver=\"f45d0c0bbfe58e272c95669a9a6fb627eafe4895\" /></ns0:iq>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"23e56ab0893e484a8fc5383bdafa892e\" type=\"set\"><ns1:query><ns1:item name=\"Cuenta propia Hot-Chilli\" subscription=\"none\" jid=\"uo293890_is6@jabber.hot-chilli.net\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" to=\"uo293890_is6@xmpp.jp/verificacion\" from=\"uo293890_is6@xmpp.jp\" type=\"set\" id=\"push3529816783189647605\"><ns1:query ver=\"d5fdb08de9eb8649a5423686acc3c3e107e4bb2a\"><ns1:item subscription=\"none\" name=\"Cuenta propia Hot-Chilli\" jid=\"uo293890_is6@jabber.hot-chilli.net\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xml:lang=\"en\" to=\"uo293890_is6@xmpp.jp/verificacion\" from=\"uo293890_is6@xmpp.jp\" type=\"result\" id=\"23e56ab0893e484a8fc5383bdafa892e\" />"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"result\" to=\"uo293890_is6@xmpp.jp\" id=\"push3529816783189647605\"><ns1:query /></ns0:iq>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"336940d9eb7e44c9a1351dd49f91b18d\" type=\"set\"><ns1:query><ns1:item name=\"Cuenta propia XMPP.JP\" subscription=\"none\" jid=\"uo293890_is6@xmpp.jp\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" to=\"uo293890_is6@jabber.hot-chilli.net/verificacion\" id=\"336940d9eb7e44c9a1351dd49f91b18d\" type=\"result\" />"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"set\" id=\"R6pph-tPWACg\"><ns1:query ver=\"1\"><ns1:item subscription=\"none\" name=\"Cuenta propia XMPP.JP\" jid=\"uo293890_is6@xmpp.jp\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"result\" id=\"R6pph-tPWACg\"><ns1:query /></ns0:iq>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" type=\"subscribe\" to=\"uo293890_is6@xmpp.jp\" id=\"3cd796f1dae743efb29b4730cefe1526\" xml:lang=\"en\" />"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" type=\"subscribe\" to=\"uo293890_is6@jabber.hot-chilli.net\" id=\"0e5fd4de8c7c45b08ba2af30f68d4c3e\" xml:lang=\"en\" />"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"set\" id=\"s-I4p72M5gKL\"><ns1:query ver=\"2\"><ns1:item subscription=\"none\" name=\"Cuenta propia XMPP.JP\" jid=\"uo293890_is6@xmpp.jp\" ask=\"subscribe\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"result\" id=\"s-I4p72M5gKL\"><ns1:query /></ns0:iq>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" to=\"uo293890_is6@xmpp.jp/verificacion\" from=\"uo293890_is6@xmpp.jp\" type=\"set\" id=\"push1802851833297577032\"><ns1:query ver=\"c958b63b05d0f776d110ea1e679f5f5c0477479e\"><ns1:item ask=\"subscribe\" subscription=\"none\" name=\"Cuenta propia Hot-Chilli\" jid=\"uo293890_is6@jabber.hot-chilli.net\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" to=\"uo293890_is6@jabber.hot-chilli.net\" xml:lang=\"en\" from=\"uo293890_is6@xmpp.jp\" id=\"0e5fd4de8c7c45b08ba2af30f68d4c3e\" type=\"subscribe\" />"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"result\" to=\"uo293890_is6@xmpp.jp\" id=\"push1802851833297577032\"><ns1:query /></ns0:iq>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"2dad65a42aa24ed49180e0febb318ab1\" xml:lang=\"en\" to=\"uo293890_is6@xmpp.jp\" type=\"subscribed\" />"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"acca2a89dbad4109af01989aa910a8e3\" xml:lang=\"en\" to=\"uo293890_is6@xmpp.jp\" />"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"87a16bb377a84a3599237df21671ae3f\" xml:lang=\"en\" to=\"uo293890_is6@xmpp.jp\" type=\"subscribe\" />"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" type=\"subscribed\" to=\"uo293890_is6@xmpp.jp\" id=\"c70cd0dd1cb54f68be0abc83605e9480\" xml:lang=\"en\" />"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" to=\"uo293890_is6@xmpp.jp/verificacion\" from=\"uo293890_is6@xmpp.jp\" type=\"set\" id=\"push12454599565015400700\"><ns1:query ver=\"ad1f8e18145557ab9c684b3ecb7c85d18339f7a9\"><ns1:item ask=\"subscribe\" subscription=\"none\" name=\"Cuenta propia Hot-Chilli\" jid=\"uo293890_is6@jabber.hot-chilli.net\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" xml:lang=\"en\" to=\"uo293890_is6@xmpp.jp/verificacion\" from=\"uo293890_is6@jabber.hot-chilli.net\" type=\"subscribe\" id=\"3cd796f1dae743efb29b4730cefe1526\" />"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"result\" to=\"uo293890_is6@xmpp.jp\" id=\"push12454599565015400700\"><ns1:query /></ns0:iq>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"e5d4cad00e0442d99e208183e4ca0dfd\" xml:lang=\"en\" to=\"uo293890_is6@jabber.hot-chilli.net\" type=\"subscribed\" />"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"250d9e0aaa68425daddac16a3a6d6936\" xml:lang=\"en\" to=\"uo293890_is6@jabber.hot-chilli.net\" />"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"2501b7f7faad4960bcfd56e946ff26f8\" xml:lang=\"en\" to=\"uo293890_is6@jabber.hot-chilli.net\" type=\"subscribe\" />"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" type=\"subscribed\" to=\"uo293890_is6@jabber.hot-chilli.net\" id=\"8cce1bce9a7747f59201f8c011d7ac7c\" xml:lang=\"en\" />"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"set\" id=\"ggJ9-bSvQ6Lg\"><ns1:query ver=\"4\"><ns1:item subscription=\"from\" name=\"Cuenta propia XMPP.JP\" jid=\"uo293890_is6@xmpp.jp\" ask=\"subscribe\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"result\" id=\"ggJ9-bSvQ6Lg\"><ns1:query /></ns0:iq>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"set\" id=\"mS3X0A_Jlg6j\"><ns1:query ver=\"4\"><ns1:item subscription=\"from\" name=\"Cuenta propia XMPP.JP\" jid=\"uo293890_is6@xmpp.jp\" ask=\"subscribe\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"result\" id=\"mS3X0A_Jlg6j\"><ns1:query /></ns0:iq>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:xmpp:delay\" to=\"uo293890_is6@xmpp.jp/verificacion\" from=\"uo293890_is6@jabber.hot-chilli.net\" type=\"unavailable\"><ns1:delay from=\"jabber.hot-chilli.net\" stamp=\"2026-12-10T14:57:26Z\" /></ns0:presence>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" to=\"uo293890_is6@xmpp.jp/verificacion\" from=\"uo293890_is6@xmpp.jp\" type=\"set\" id=\"push9341628190272070724\"><ns1:query ver=\"cc7ea70592e5a9c22d7b69504019f6fd314970fc\"><ns1:item ask=\"subscribe\" subscription=\"from\" name=\"Cuenta propia Hot-Chilli\" jid=\"uo293890_is6@jabber.hot-chilli.net\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"result\" to=\"uo293890_is6@xmpp.jp\" id=\"push9341628190272070724\"><ns1:query /></ns0:iq>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" to=\"uo293890_is6@xmpp.jp/verificacion\" from=\"uo293890_is6@xmpp.jp\" type=\"set\" id=\"push13472337549429804923\"><ns1:query ver=\"fb4d79902f6a96c25e5fdc133aba5949eac72838\"><ns1:item subscription=\"both\" name=\"Cuenta propia Hot-Chilli\" jid=\"uo293890_is6@jabber.hot-chilli.net\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" xml:lang=\"en\" to=\"uo293890_is6@xmpp.jp/verificacion\" from=\"uo293890_is6@jabber.hot-chilli.net\" type=\"subscribed\" id=\"2dad65a42aa24ed49180e0febb318ab1\" />"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" xmlns:ns1=\"vcard-temp:x:update\" xmlns:ns2=\"urn:xmpp:delay\" xml:lang=\"en\" to=\"uo293890_is6@xmpp.jp/verificacion\" from=\"uo293890_is6@jabber.hot-chilli.net/verificacion\" id=\"acca2a89dbad4109af01989aa910a8e3\"><ns1:x><ns1:photo /></ns1:x><ns2:delay from=\"jabber.hot-chilli.net\" stamp=\"2026-12-10T14:57:26Z\" /></ns0:presence>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" xmlns:ns1=\"vcard-temp:x:update\" xml:lang=\"en\" to=\"uo293890_is6@xmpp.jp/verificacion\" from=\"uo293890_is6@jabber.hot-chilli.net/verificacion\" id=\"acca2a89dbad4109af01989aa910a8e3\"><ns1:x><ns1:photo /></ns1:x></ns0:presence>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"result\" to=\"uo293890_is6@xmpp.jp\" id=\"push13472337549429804923\"><ns1:query /></ns0:iq>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"373337ce812641479d46a759e780cf92\" type=\"get\"><ns1:query ver=\"fb4d79902f6a96c25e5fdc133aba5949eac72838\" /></ns0:iq>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"6c38cab34f38426fa07313f8d22f959a\" type=\"get\"><ns1:query ver=\"4\" /></ns0:iq>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" to=\"uo293890_is6@jabber.hot-chilli.net\" xml:lang=\"en\" from=\"uo293890_is6@xmpp.jp\" id=\"e5d4cad00e0442d99e208183e4ca0dfd\" type=\"subscribed\" />"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"set\" id=\"G_IQRuNPsSvy\"><ns1:query ver=\"5\"><ns1:item subscription=\"both\" name=\"Cuenta propia XMPP.JP\" jid=\"uo293890_is6@xmpp.jp\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" xmlns:ns1=\"vcard-temp:x:update\" to=\"uo293890_is6@jabber.hot-chilli.net\" xml:lang=\"en\" from=\"uo293890_is6@xmpp.jp/verificacion\" id=\"250d9e0aaa68425daddac16a3a6d6936\"><ns1:x /></ns0:presence>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" xmlns:ns1=\"vcard-temp:x:update\" to=\"uo293890_is6@jabber.hot-chilli.net\" xml:lang=\"en\" from=\"uo293890_is6@xmpp.jp/verificacion\" id=\"250d9e0aaa68425daddac16a3a6d6936\"><ns1:x /></ns0:presence>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"result\" id=\"G_IQRuNPsSvy\"><ns1:query /></ns0:iq>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" to=\"uo293890_is6@jabber.hot-chilli.net/verificacion\" id=\"6c38cab34f38426fa07313f8d22f959a\" type=\"result\"><ns1:query ver=\"5\"><ns1:item subscription=\"both\" name=\"Cuenta propia XMPP.JP\" jid=\"uo293890_is6@xmpp.jp\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xml:lang=\"en\" to=\"uo293890_is6@xmpp.jp/verificacion\" from=\"uo293890_is6@xmpp.jp\" type=\"result\" id=\"373337ce812641479d46a759e780cf92\" />"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" xmlns:ns1=\"vcard-temp:x:update\" xmlns:ns2=\"urn:xmpp:delay\" xml:lang=\"en\" to=\"uo293890_is6@xmpp.jp/verificacion\" from=\"uo293890_is6@jabber.hot-chilli.net/verificacion\" id=\"acca2a89dbad4109af01989aa910a8e3\"><ns1:x><ns1:photo /></ns1:x><ns2:delay from=\"jabber.hot-chilli.net\" stamp=\"2026-12-10T14:57:26Z\" /></ns0:presence>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" type=\"chat\" to=\"uo293890_is6@jabber.hot-chilli.net\" id=\"0084ab601a754d3cb16a0d143a4a3c91\" xml:lang=\"en\"><ns0:body>Hola desde XMPP.JP. Prueba P6 b8411b3c.</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" to=\"uo293890_is6@jabber.hot-chilli.net\" xml:lang=\"en\" from=\"uo293890_is6@xmpp.jp/verificacion\" id=\"0084ab601a754d3cb16a0d143a4a3c91\" type=\"chat\"><ns0:body>Hola desde XMPP.JP. Prueba P6 b8411b3c.</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "jabber.hot-chilli.net",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" type=\"chat\" to=\"uo293890_is6@xmpp.jp\" id=\"8882ad4ebfda42bf94d108896fe4f20f\" xml:lang=\"en\"><ns0:body>Respuesta desde Hot-Chilli. Prueba P6 b8411b3c.</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "xmpp.jp",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xml:lang=\"en\" to=\"uo293890_is6@xmpp.jp\" from=\"uo293890_is6@jabber.hot-chilli.net/verificacion\" type=\"chat\" id=\"8882ad4ebfda42bf94d108896fe4f20f\"><ns0:body>Respuesta desde Hot-Chilli. Prueba P6 b8411b3c.</ns0:body></ns0:message>"
+  }
+]

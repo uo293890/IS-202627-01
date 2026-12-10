@@ -1,0 +1,4 @@
+subject=C = GB, L = The Internet, O = Your Organisation, OU = XMPP Department, CN = ingserv99, emailAddress = xmpp@ingserv99
+notBefore=Dec 10 14:22:04 2026 GMT
+notAfter=Dec 10 14:22:04 2027 GMT
+sha256 Fingerprint=93:B2:A5:AD:60:CF:D8:C5:53:E8:F4:87:F8:E6:7A:5C:9D:4B:80:70:E6:89:04:AF:DD:08:B3:7A:01:35:1F:FC

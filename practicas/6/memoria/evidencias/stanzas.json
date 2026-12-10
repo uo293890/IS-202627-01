@@ -1,0 +1,712 @@
+[
+  {
+    "cliente": "companero",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:ietf:params:xml:ns:xmpp-bind\" id=\"e12ac1ae7063443a9449f4f0920d8ba8\" type=\"set\"><ns1:bind><ns1:resource>pruebas</ns1:resource></ns1:bind></ns0:iq>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:ietf:params:xml:ns:xmpp-bind\" id=\"38b83d2185174b91ad8e5df7dc088228\" type=\"set\"><ns1:bind><ns1:resource>pruebas</ns1:resource></ns1:bind></ns0:iq>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:ietf:params:xml:ns:xmpp-bind\" id=\"e12ac1ae7063443a9449f4f0920d8ba8\" type=\"result\"><ns1:bind><ns1:jid>companero@ingserv99/pruebas</ns1:jid></ns1:bind></ns0:iq>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"a36df7f9603a4f1a9618cf1a3a213a91\" xml:lang=\"en\" />"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"57d3bc8f7cf141c1bf7d1bfdf96373a8\" type=\"get\"><ns1:query ver=\"\" /></ns0:iq>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"a36df7f9603a4f1a9618cf1a3a213a91\" xml:lang=\"en\" from=\"companero@ingserv99/pruebas\" />"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"57d3bc8f7cf141c1bf7d1bfdf96373a8\" type=\"result\" to=\"companero@ingserv99/pruebas\"><ns1:query ver=\"1\" /></ns0:iq>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:ietf:params:xml:ns:xmpp-bind\" id=\"38b83d2185174b91ad8e5df7dc088228\" type=\"result\"><ns1:bind><ns1:jid>uo293890@ingserv99/pruebas</ns1:jid></ns1:bind></ns0:iq>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:ietf:params:xml:ns:xmpp-bind\" id=\"d98099021a174134aba80f7752266f31\" type=\"set\"><ns1:bind><ns1:resource>pruebas</ns1:resource></ns1:bind></ns0:iq>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"758d2b51a55343d896a38d69a0a280a0\" xml:lang=\"en\" />"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"64e857ac4e5945268d0ef31576d767cc\" type=\"get\"><ns1:query ver=\"\" /></ns0:iq>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"758d2b51a55343d896a38d69a0a280a0\" xml:lang=\"en\" from=\"uo293890@ingserv99/pruebas\" />"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"64e857ac4e5945268d0ef31576d767cc\" type=\"result\" to=\"uo293890@ingserv99/pruebas\"><ns1:query ver=\"1\" /></ns0:iq>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:ietf:params:xml:ns:xmpp-bind\" id=\"d98099021a174134aba80f7752266f31\" type=\"result\"><ns1:bind><ns1:jid>bot@ingserv99/pruebas</ns1:jid></ns1:bind></ns0:iq>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"de8fa3b440364b6f9541f20652fe5313\" xml:lang=\"en\" />"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"f12e75424d534dc0b554d018318046e4\" type=\"get\"><ns1:query ver=\"\" /></ns0:iq>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"cb8617b5a3f74ee8850d28180b92c7e8\" type=\"get\"><ns1:query ver=\"\" /></ns0:iq>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"de8fa3b440364b6f9541f20652fe5313\" xml:lang=\"en\" from=\"bot@ingserv99/pruebas\" />"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"f12e75424d534dc0b554d018318046e4\" type=\"result\" to=\"bot@ingserv99/pruebas\"><ns1:query ver=\"1\" /></ns0:iq>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"cb8617b5a3f74ee8850d28180b92c7e8\" type=\"result\" to=\"bot@ingserv99/pruebas\"><ns1:query ver=\"1\" /></ns0:iq>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"a993a78cdf384c81990b9716f426c49e\" type=\"set\"><ns1:query><ns1:item subscription=\"none\" jid=\"companero@ingserv99\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" id=\"a993a78cdf384c81990b9716f426c49e\" type=\"result\" to=\"uo293890@ingserv99/pruebas\" />"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"lx1\" type=\"set\"><ns1:query ver=\"1\"><ns1:item jid=\"companero@ingserv99\" subscription=\"none\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"result\" id=\"lx1\"><ns1:query /></ns0:iq>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"2d2780cb17c34618b3c00c623bc65267\" type=\"set\"><ns1:query><ns1:item subscription=\"none\" jid=\"uo293890@ingserv99\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" id=\"2d2780cb17c34618b3c00c623bc65267\" type=\"result\" to=\"companero@ingserv99/pruebas\" />"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"lx2\" type=\"set\"><ns1:query ver=\"1\"><ns1:item jid=\"uo293890@ingserv99\" subscription=\"none\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"result\" id=\"lx2\"><ns1:query /></ns0:iq>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" type=\"subscribed\" to=\"uo293890@ingserv99\" id=\"c5f4d7e1d7914193b5b05ab604cd030a\" xml:lang=\"en\" />"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" type=\"subscribe\" to=\"uo293890@ingserv99\" id=\"24ef4343c1c6486093d082a53d85826f\" xml:lang=\"en\" />"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" type=\"subscribe\" to=\"companero@ingserv99\" id=\"2f8dc83704fd447cbbd41f7ddb549e6f\" xml:lang=\"en\" />"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" type=\"subscribed\" to=\"companero@ingserv99\" id=\"31c4a629fce14f5ca5dd507c2fa07dcc\" xml:lang=\"en\" />"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"27ff0be6e9554fc1bc836dd5fa427b6a\" type=\"get\"><ns1:query ver=\"1\" /></ns0:iq>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" type=\"subscribe\" to=\"companero@ingserv99\" from=\"uo293890@ingserv99\" id=\"2f8dc83704fd447cbbd41f7ddb549e6f\" xml:lang=\"en\" />"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:xmpp:delay\" id=\"758d2b51a55343d896a38d69a0a280a0\" to=\"companero@ingserv99\" xml:lang=\"en\" from=\"uo293890@ingserv99/pruebas\"><ns1:delay from=\"ingserv99\" stamp=\"2026-12-10T14:27:51Z\" /></ns0:presence>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"lx4\" type=\"set\"><ns1:query ver=\"3\"><ns1:item jid=\"uo293890@ingserv99\" subscription=\"from\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"lx6\" type=\"set\"><ns1:query ver=\"4\"><ns1:item jid=\"uo293890@ingserv99\" ask=\"subscribe\" subscription=\"from\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" type=\"unavailable\" to=\"companero@ingserv99\" from=\"uo293890@ingserv99\" />"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"lx3\" type=\"set\"><ns1:query ver=\"2\"><ns1:item jid=\"companero@ingserv99\" ask=\"subscribe\" subscription=\"none\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" type=\"unavailable\" to=\"uo293890@ingserv99\" from=\"companero@ingserv99\" />"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"27ff0be6e9554fc1bc836dd5fa427b6a\" type=\"result\" to=\"uo293890@ingserv99/pruebas\"><ns1:query ver=\"2\"><ns1:item jid=\"companero@ingserv99\" ask=\"subscribe\" subscription=\"none\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" type=\"subscribed\" to=\"uo293890@ingserv99\" from=\"companero@ingserv99\" id=\"c5f4d7e1d7914193b5b05ab604cd030a\" xml:lang=\"en\" />"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"lx5\" type=\"set\"><ns1:query ver=\"3\"><ns1:item jid=\"companero@ingserv99\" subscription=\"to\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:xmpp:delay\" id=\"a36df7f9603a4f1a9618cf1a3a213a91\" to=\"uo293890@ingserv99\" xml:lang=\"en\" from=\"companero@ingserv99/pruebas\"><ns1:delay from=\"ingserv99\" stamp=\"2026-12-10T14:27:51Z\" /></ns0:presence>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" type=\"subscribe\" to=\"uo293890@ingserv99\" from=\"companero@ingserv99\" id=\"24ef4343c1c6486093d082a53d85826f\" xml:lang=\"en\" />"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"a9affa4507484592bd373336cb40e414\" xml:lang=\"en\" to=\"uo293890@ingserv99\" type=\"subscribed\" />"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"a36df7f9603a4f1a9618cf1a3a213a91\" xml:lang=\"en\" to=\"uo293890@ingserv99\" />"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"2da54e9fb7b74fee89d556d440542fd9\" xml:lang=\"en\" to=\"uo293890@ingserv99\" type=\"subscribe\" />"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"result\" id=\"lx4\"><ns1:query /></ns0:iq>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"result\" id=\"lx6\"><ns1:query /></ns0:iq>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"result\" id=\"lx3\"><ns1:query /></ns0:iq>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"result\" id=\"lx5\"><ns1:query /></ns0:iq>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"60a564fca71d4d71bd7e250bdf59a5db\" xml:lang=\"en\" to=\"companero@ingserv99\" type=\"subscribed\" />"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"758d2b51a55343d896a38d69a0a280a0\" xml:lang=\"en\" to=\"companero@ingserv99\" />"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"7fe392801cbb482d939723ab3cceee9e\" xml:lang=\"en\" to=\"companero@ingserv99\" type=\"subscribe\" />"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"e5fefea86ddc4de6ab3fd1b9bf3309d0\" type=\"get\"><ns1:query ver=\"4\" /></ns0:iq>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:xmpp:delay\" id=\"a36df7f9603a4f1a9618cf1a3a213a91\" to=\"uo293890@ingserv99\" xml:lang=\"en\" from=\"companero@ingserv99/pruebas\"><ns1:delay from=\"ingserv99\" stamp=\"2026-12-10T14:27:51Z\" /></ns0:presence>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" type=\"subscribed\" to=\"companero@ingserv99\" from=\"uo293890@ingserv99\" id=\"60a564fca71d4d71bd7e250bdf59a5db\" xml:lang=\"en\" />"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"lx8\" type=\"set\"><ns1:query ver=\"5\"><ns1:item jid=\"uo293890@ingserv99\" subscription=\"both\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:xmpp:delay\" id=\"758d2b51a55343d896a38d69a0a280a0\" to=\"companero@ingserv99\" xml:lang=\"en\" from=\"uo293890@ingserv99/pruebas\"><ns1:delay from=\"ingserv99\" stamp=\"2026-12-10T14:27:51Z\" /></ns0:presence>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"758d2b51a55343d896a38d69a0a280a0\" xml:lang=\"en\" to=\"companero@ingserv99\" from=\"uo293890@ingserv99/pruebas\" />"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:xmpp:delay\" id=\"758d2b51a55343d896a38d69a0a280a0\" to=\"companero@ingserv99\" xml:lang=\"en\" from=\"uo293890@ingserv99/pruebas\"><ns1:delay from=\"ingserv99\" stamp=\"2026-12-10T14:27:51Z\" /></ns0:presence>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"lx10\" type=\"set\"><ns1:query ver=\"5\"><ns1:item jid=\"uo293890@ingserv99\" subscription=\"both\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:xmpp:delay\" id=\"758d2b51a55343d896a38d69a0a280a0\" to=\"companero@ingserv99\" xml:lang=\"en\" from=\"uo293890@ingserv99/pruebas\"><ns1:delay from=\"ingserv99\" stamp=\"2026-12-10T14:27:51Z\" /></ns0:presence>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:xmpp:delay\" id=\"758d2b51a55343d896a38d69a0a280a0\" to=\"companero@ingserv99\" xml:lang=\"en\" from=\"uo293890@ingserv99/pruebas\"><ns1:delay from=\"ingserv99\" stamp=\"2026-12-10T14:27:51Z\" /></ns0:presence>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"e5fefea86ddc4de6ab3fd1b9bf3309d0\" type=\"result\" to=\"companero@ingserv99/pruebas\"><ns1:query ver=\"5\"><ns1:item jid=\"uo293890@ingserv99\" subscription=\"both\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"result\" id=\"lx8\"><ns1:query /></ns0:iq>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"result\" id=\"lx10\"><ns1:query /></ns0:iq>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"d6e2614db64b4af88a7d057796491c73\" xml:lang=\"en\" />"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"7167c40bd38b421c935e0dbc84a98315\" xml:lang=\"en\"><ns0:show>chat</ns0:show></ns0:presence>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"lx7\" type=\"set\"><ns1:query ver=\"5\"><ns1:item jid=\"companero@ingserv99\" subscription=\"both\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:xmpp:delay\" id=\"a36df7f9603a4f1a9618cf1a3a213a91\" to=\"uo293890@ingserv99\" xml:lang=\"en\" from=\"companero@ingserv99/pruebas\"><ns1:delay from=\"ingserv99\" stamp=\"2026-12-10T14:27:51Z\" /></ns0:presence>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" id=\"lx9\" type=\"set\"><ns1:query ver=\"5\"><ns1:item jid=\"companero@ingserv99\" subscription=\"both\" /></ns1:query></ns0:iq>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:xmpp:delay\" id=\"a36df7f9603a4f1a9618cf1a3a213a91\" to=\"uo293890@ingserv99\" xml:lang=\"en\" from=\"companero@ingserv99/pruebas\"><ns1:delay from=\"ingserv99\" stamp=\"2026-12-10T14:27:51Z\" /></ns0:presence>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:xmpp:delay\" id=\"a36df7f9603a4f1a9618cf1a3a213a91\" to=\"uo293890@ingserv99\" xml:lang=\"en\" from=\"companero@ingserv99/pruebas\"><ns1:delay from=\"ingserv99\" stamp=\"2026-12-10T14:27:51Z\" /></ns0:presence>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"a36df7f9603a4f1a9618cf1a3a213a91\" xml:lang=\"en\" to=\"uo293890@ingserv99\" from=\"companero@ingserv99/pruebas\" />"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" xmlns:ns1=\"urn:xmpp:delay\" id=\"a36df7f9603a4f1a9618cf1a3a213a91\" to=\"uo293890@ingserv99\" xml:lang=\"en\" from=\"companero@ingserv99/pruebas\"><ns1:delay from=\"ingserv99\" stamp=\"2026-12-10T14:27:51Z\" /></ns0:presence>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"result\" id=\"lx7\"><ns1:query /></ns0:iq>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:iq xmlns:ns0=\"jabber:client\" xmlns:ns1=\"jabber:iq:roster\" type=\"result\" id=\"lx9\"><ns1:query /></ns0:iq>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"d6e2614db64b4af88a7d057796491c73\" xml:lang=\"en\" from=\"uo293890@ingserv99/pruebas\" />"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"7167c40bd38b421c935e0dbc84a98315\" xml:lang=\"en\" from=\"uo293890@ingserv99/pruebas\"><ns0:show>chat</ns0:show></ns0:presence>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"d6e2614db64b4af88a7d057796491c73\" to=\"companero@ingserv99\" xml:lang=\"en\" from=\"uo293890@ingserv99/pruebas\" />"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"7167c40bd38b421c935e0dbc84a98315\" to=\"companero@ingserv99\" xml:lang=\"en\" from=\"uo293890@ingserv99/pruebas\"><ns0:show>chat</ns0:show></ns0:presence>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"7ba95bae9a7941418cfcc9d2c74f64a9\" xml:lang=\"en\"><ns0:show>away</ns0:show></ns0:presence>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"7ba95bae9a7941418cfcc9d2c74f64a9\" xml:lang=\"en\" from=\"uo293890@ingserv99/pruebas\"><ns0:show>away</ns0:show></ns0:presence>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"7ba95bae9a7941418cfcc9d2c74f64a9\" to=\"companero@ingserv99\" xml:lang=\"en\" from=\"uo293890@ingserv99/pruebas\"><ns0:show>away</ns0:show></ns0:presence>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"23c8da949e554745bf4b62752350f20a\" xml:lang=\"en\"><ns0:show>xa</ns0:show></ns0:presence>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"23c8da949e554745bf4b62752350f20a\" to=\"companero@ingserv99\" xml:lang=\"en\" from=\"uo293890@ingserv99/pruebas\"><ns0:show>xa</ns0:show></ns0:presence>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"23c8da949e554745bf4b62752350f20a\" xml:lang=\"en\" from=\"uo293890@ingserv99/pruebas\"><ns0:show>xa</ns0:show></ns0:presence>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"e0dc7aff66bf4dc488cb66c7bd0fe0b8\" xml:lang=\"en\"><ns0:show>dnd</ns0:show><ns0:status>Estoy en clase de practicas</ns0:status></ns0:presence>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"e0dc7aff66bf4dc488cb66c7bd0fe0b8\" to=\"companero@ingserv99\" xml:lang=\"en\" from=\"uo293890@ingserv99/pruebas\"><ns0:show>dnd</ns0:show><ns0:status>Estoy en clase de practicas</ns0:status></ns0:presence>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" id=\"e0dc7aff66bf4dc488cb66c7bd0fe0b8\" xml:lang=\"en\" from=\"uo293890@ingserv99/pruebas\"><ns0:show>dnd</ns0:show><ns0:status>Estoy en clase de practicas</ns0:status></ns0:presence>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" type=\"chat\" to=\"companero@ingserv99/pruebas\" id=\"3c6a25f993d74a15b1695c616de74767\" xml:lang=\"en\"><ns0:body>Hola, companero. Prueba real de XMPP.</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" type=\"chat\" to=\"companero@ingserv99/pruebas\" from=\"uo293890@ingserv99/pruebas\" id=\"3c6a25f993d74a15b1695c616de74767\" xml:lang=\"en\"><ns0:body>Hola, companero. Prueba real de XMPP.</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" id=\"2d456025cb1b443bb48178711cf85ac4\" xml:lang=\"en\" to=\"companero@ingserv99/pruebas\" type=\"chat\"><ns1:active /></ns0:message>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" type=\"chat\" to=\"companero@ingserv99/pruebas\" from=\"uo293890@ingserv99/pruebas\" id=\"2d456025cb1b443bb48178711cf85ac4\" xml:lang=\"en\"><ns1:active /></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" id=\"a4f08a1e34ab47e683c4a7f209c45f57\" xml:lang=\"en\" to=\"companero@ingserv99/pruebas\" type=\"chat\"><ns1:composing /></ns0:message>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" type=\"chat\" to=\"companero@ingserv99/pruebas\" from=\"uo293890@ingserv99/pruebas\" id=\"a4f08a1e34ab47e683c4a7f209c45f57\" xml:lang=\"en\"><ns1:composing /></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" id=\"64711ca883104ea895fcd4b160d81781\" xml:lang=\"en\" to=\"companero@ingserv99/pruebas\" type=\"chat\"><ns1:paused /></ns0:message>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" type=\"chat\" to=\"companero@ingserv99/pruebas\" from=\"uo293890@ingserv99/pruebas\" id=\"64711ca883104ea895fcd4b160d81781\" xml:lang=\"en\"><ns1:paused /></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" id=\"3b0bd1491ba5441bb67273a0b76f3b7f\" xml:lang=\"en\" to=\"companero@ingserv99/pruebas\" type=\"chat\"><ns1:inactive /></ns0:message>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" type=\"chat\" to=\"companero@ingserv99/pruebas\" from=\"uo293890@ingserv99/pruebas\" id=\"3b0bd1491ba5441bb67273a0b76f3b7f\" xml:lang=\"en\"><ns1:inactive /></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:html=\"http://www.w3.org/1999/xhtml\" xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/xhtml-im\" id=\"735eaa373e2e4849b55e661c2342e36f\" xml:lang=\"en\" to=\"companero@ingserv99/pruebas\" type=\"chat\"><ns0:body>Mensaje en negrita y cursiva</ns0:body><ns1:html><html:body xml:lang=\"en\"><html:p>Mensaje en <html:strong>negrita</html:strong> y <html:em>cursiva</html:em></html:p></html:body></ns1:html></ns0:message>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:html=\"http://www.w3.org/1999/xhtml\" xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/xhtml-im\" type=\"chat\" to=\"companero@ingserv99/pruebas\" from=\"uo293890@ingserv99/pruebas\" id=\"735eaa373e2e4849b55e661c2342e36f\" xml:lang=\"en\"><ns0:body>Mensaje en negrita y cursiva</ns0:body><ns1:html><html:body xml:lang=\"en\"><html:p>Mensaje en <html:strong>negrita</html:strong> y <html:em>cursiva</html:em></html:p></html:body></ns1:html></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" type=\"chat\" to=\"bot@ingserv99/pruebas\" id=\"f0f535a46cb240b9996bb0dbb66cf357\" xml:lang=\"en\"><ns0:body>Mensaje del ejercicio inicial</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" type=\"chat\" to=\"bot@ingserv99/pruebas\" from=\"uo293890@ingserv99/pruebas\" id=\"f0f535a46cb240b9996bb0dbb66cf357\" xml:lang=\"en\"><ns0:body>Mensaje del ejercicio inicial</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" type=\"chat\" to=\"bot@ingserv99/pruebas\" id=\"c694b19c7f9b4c6d89a570c642859243\" xml:lang=\"en\"><ns0:body>Hola</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" type=\"chat\" to=\"bot@ingserv99/pruebas\" from=\"uo293890@ingserv99/pruebas\" id=\"c694b19c7f9b4c6d89a570c642859243\" xml:lang=\"en\"><ns0:body>Hola</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" id=\"0ee71bd656bf42bba2a0c0912ca8896f\" xml:lang=\"en\" to=\"uo293890@ingserv99/pruebas\" type=\"chat\"><ns0:body>¿Hola?</ns0:body><ns1:active /></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" type=\"chat\" to=\"uo293890@ingserv99/pruebas\" from=\"bot@ingserv99/pruebas\" id=\"0ee71bd656bf42bba2a0c0912ca8896f\" xml:lang=\"en\"><ns0:body>¿Hola?</ns0:body><ns1:active /></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" type=\"chat\" to=\"bot@ingserv99/pruebas\" id=\"0bf0f6e97adf47288c4f44a8ac02e9b4\" xml:lang=\"en\"><ns0:body>=2**10</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" type=\"chat\" to=\"bot@ingserv99/pruebas\" from=\"uo293890@ingserv99/pruebas\" id=\"0bf0f6e97adf47288c4f44a8ac02e9b4\" xml:lang=\"en\"><ns0:body>=2**10</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" id=\"d7ff0a6984184a92bae00265e39e957e\" xml:lang=\"en\" to=\"uo293890@ingserv99/pruebas\" type=\"chat\"><ns0:body>1024</ns0:body><ns1:active /></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" type=\"chat\" to=\"uo293890@ingserv99/pruebas\" from=\"bot@ingserv99/pruebas\" id=\"d7ff0a6984184a92bae00265e39e957e\" xml:lang=\"en\"><ns0:body>1024</ns0:body><ns1:active /></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" type=\"chat\" to=\"bot@ingserv99/pruebas\" id=\"212b850ff50e48a685908fa7d5f96cfd\" xml:lang=\"en\"><ns0:body>=2+3*4</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" type=\"chat\" to=\"bot@ingserv99/pruebas\" from=\"uo293890@ingserv99/pruebas\" id=\"212b850ff50e48a685908fa7d5f96cfd\" xml:lang=\"en\"><ns0:body>=2+3*4</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" id=\"87409f6a263b4963b310276aaec8ea9e\" xml:lang=\"en\" to=\"uo293890@ingserv99/pruebas\" type=\"chat\"><ns0:body>14</ns0:body><ns1:active /></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" type=\"chat\" to=\"uo293890@ingserv99/pruebas\" from=\"bot@ingserv99/pruebas\" id=\"87409f6a263b4963b310276aaec8ea9e\" xml:lang=\"en\"><ns0:body>14</ns0:body><ns1:active /></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" type=\"chat\" to=\"bot@ingserv99/pruebas\" id=\"0e0da25b7aa644abb8e4b84166213846\" xml:lang=\"en\"><ns0:body>=1/0</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" type=\"chat\" to=\"bot@ingserv99/pruebas\" from=\"uo293890@ingserv99/pruebas\" id=\"0e0da25b7aa644abb8e4b84166213846\" xml:lang=\"en\"><ns0:body>=1/0</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" id=\"2017098545434824a50da644d4196e8f\" xml:lang=\"en\" to=\"uo293890@ingserv99/pruebas\" type=\"chat\"><ns0:body>Error: operacion no valida</ns0:body><ns1:active /></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" type=\"chat\" to=\"uo293890@ingserv99/pruebas\" from=\"bot@ingserv99/pruebas\" id=\"2017098545434824a50da644d4196e8f\" xml:lang=\"en\"><ns0:body>Error: operacion no valida</ns0:body><ns1:active /></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" type=\"chat\" to=\"bot@ingserv99/pruebas\" id=\"65621691dc6941079e6eaf475dd9afb9\" xml:lang=\"en\"><ns0:body>=__import__('os').environ.get('CLAVEBOT')</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" type=\"chat\" to=\"bot@ingserv99/pruebas\" from=\"uo293890@ingserv99/pruebas\" id=\"65621691dc6941079e6eaf475dd9afb9\" xml:lang=\"en\"><ns0:body>=__import__('os').environ.get('CLAVEBOT')</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" id=\"5b7e0893be194775a03cc57b281f6158\" xml:lang=\"en\" to=\"uo293890@ingserv99/pruebas\" type=\"chat\"><ns0:body>Error: solo se permiten numeros y operadores aritmeticos</ns0:body><ns1:active /></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" type=\"chat\" to=\"uo293890@ingserv99/pruebas\" from=\"bot@ingserv99/pruebas\" id=\"5b7e0893be194775a03cc57b281f6158\" xml:lang=\"en\"><ns0:body>Error: solo se permiten numeros y operadores aritmeticos</ns0:body><ns1:active /></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" type=\"chat\" to=\"bot@ingserv99/pruebas\" id=\"596e91ac313c435cb404a184e4b9ccdd\" xml:lang=\"en\"><ns0:body>=2**1000000</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" type=\"chat\" to=\"bot@ingserv99/pruebas\" from=\"uo293890@ingserv99/pruebas\" id=\"596e91ac313c435cb404a184e4b9ccdd\" xml:lang=\"en\"><ns0:body>=2**1000000</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" id=\"9e34b737710644d88a3c8420d5d67755\" xml:lang=\"en\" to=\"uo293890@ingserv99/pruebas\" type=\"chat\"><ns0:body>Error: potencia demasiado grande</ns0:body><ns1:active /></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" type=\"chat\" to=\"uo293890@ingserv99/pruebas\" from=\"bot@ingserv99/pruebas\" id=\"9e34b737710644d88a3c8420d5d67755\" xml:lang=\"en\"><ns0:body>Error: potencia demasiado grande</ns0:body><ns1:active /></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" id=\"4a2eea4ccdd94bbfaa0ec0d699ed7c5e\" xml:lang=\"en\" to=\"bot@ingserv99/pruebas\" type=\"chat\"><ns1:active /></ns0:message>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" type=\"chat\" to=\"bot@ingserv99/pruebas\" from=\"uo293890@ingserv99/pruebas\" id=\"4a2eea4ccdd94bbfaa0ec0d699ed7c5e\" xml:lang=\"en\"><ns1:active /></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" id=\"2c75e4d891934b9a97acacfdd0247e17\" xml:lang=\"en\" to=\"bot@ingserv99/pruebas\" type=\"chat\"><ns1:composing /></ns0:message>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" type=\"chat\" to=\"bot@ingserv99/pruebas\" from=\"uo293890@ingserv99/pruebas\" id=\"2c75e4d891934b9a97acacfdd0247e17\" xml:lang=\"en\"><ns1:composing /></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" id=\"2537825a0ca74f2e981000a45ecce235\" xml:lang=\"en\" to=\"bot@ingserv99/pruebas\" type=\"chat\"><ns1:paused /></ns0:message>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" type=\"chat\" to=\"bot@ingserv99/pruebas\" from=\"uo293890@ingserv99/pruebas\" id=\"2537825a0ca74f2e981000a45ecce235\" xml:lang=\"en\"><ns1:paused /></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" id=\"7c8efbab730946b6af79460b59ced736\" xml:lang=\"en\" to=\"bot@ingserv99/pruebas\" type=\"chat\"><ns1:inactive /></ns0:message>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" xmlns:ns1=\"http://jabber.org/protocol/chatstates\" type=\"chat\" to=\"bot@ingserv99/pruebas\" from=\"uo293890@ingserv99/pruebas\" id=\"7c8efbab730946b6af79460b59ced736\" xml:lang=\"en\"><ns1:inactive /></ns0:message>"
+  },
+  {
+    "cliente": "alumno",
+    "sentido": "enviada",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" type=\"normal\" to=\"bot@ingserv99/pruebas\" id=\"fe6f3c8f6a8144ce8741569a72841748\" xml:lang=\"en\"><ns0:body>Un mensaje normal se ignora</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "bot",
+    "sentido": "recibida",
+    "xml": "<ns0:message xmlns:ns0=\"jabber:client\" type=\"normal\" to=\"bot@ingserv99/pruebas\" from=\"uo293890@ingserv99/pruebas\" id=\"fe6f3c8f6a8144ce8741569a72841748\" xml:lang=\"en\"><ns0:body>Un mensaje normal se ignora</ns0:body></ns0:message>"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" type=\"unavailable\" to=\"companero@ingserv99\" from=\"uo293890@ingserv99/pruebas\" />"
+  },
+  {
+    "cliente": "companero",
+    "sentido": "recibida",
+    "xml": "<ns0:presence xmlns:ns0=\"jabber:client\" type=\"unavailable\" to=\"companero@ingserv99\" from=\"uo293890@ingserv99/pruebas\" />"
+  }
+]

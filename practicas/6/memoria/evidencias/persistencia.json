@@ -1,0 +1,12 @@
+{
+  "fecha": "2026-12-10T15:02:51.399792+00:00",
+  "resultado": "OK",
+  "contenedores_recreados": true,
+  "configuracion_certificado_cuentas_roster_conservados": true,
+  "archivos_privados_comprobados": 6,
+  "login_y_roster_tras_recrear": {
+    "alumno": "both",
+    "companero": "both"
+  },
+  "prueba_integracion_tras_recrear": "OK"
+}

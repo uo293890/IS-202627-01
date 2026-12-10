@@ -14,12 +14,13 @@ Repositorio de prácticas de laboratorio de `uo293890`. Cada sesión tiene su c�
 | [3](practicas/3) | FTP, SFTP, SSH y Telnet | Pendiente de documentar |
 | [4](practicas/4) | DNS y correo electrónico | Pendiente de documentar |
 | [5](practicas/5) | HTML5, Wowza, VOD, directo y streaming adaptativo | [Memoria](practicas/5/memoria/memoria.md) · [PDF](practicas/5/memoria/memoria.pdf) |
+| [6](practicas/6) | XMPP, Prosody, Pidgin, federación y bot Python | [Memoria](practicas/6/memoria/memoria.md) · [PDF](practicas/6/memoria/memoria.pdf) |
 
 ## Organización
 
 ```text
 practicas/
-  1-3/  1-4/  2-1/  2-2/  2-3/  3/  4/  5/
+  1-3/  1-4/  2-1/  2-2/  2-3/  3/  4/  5/  6/
     codigo y configuracion de cada sesion
     memoria/
       memoria.md

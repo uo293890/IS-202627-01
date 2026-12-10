@@ -1,0 +1,52 @@
+++ id -u
+++ id -u prosody
++ [[ 1000 -eq 1000 ]]
+++ ls -A /etc/prosody
+++ head -1
++ [[ -z certs ]]
++ [[ -n '' ]]
+++ ls -A /usr/lib/prosody/modules-community
+++ head -1
++ '[' -z ']'
++ /usr/bin/update-modules
+++ ls -A /usr/lib/prosody/modules-community
+++ head -1
++ [[ -z '' ]]
++ hg clone https://hg.prosody.im/prosody-modules/ /usr/lib/prosody/modules-community
+no compatible clone bundles available on server; falling back to regular clone
+(you may want to report this to the server operator)
+requesting all changes
+adding changesets
+adding manifests
+adding file changes
+added 6710 changesets with 8830 changes to 1865 files
+updating to branch default
+1127 files updated, 0 files merged, 0 files removed, 0 files unresolved
++ [[ prosody == \p\r\o\s\o\d\y ]]
++ [[ -n '' ]]
++ exec prosody
+general             [1minfo[0m	Hello and welcome to Prosody version 0.10 nightly build 500 (2019-01-05, 7e053c022782)
+general             [1minfo[0m	Prosody is using the select backend for connection handling
+portmanager         [1minfo[0m	Activated service 'c2s' on [::]:5222, [*]:5222
+portmanager         [1minfo[0m	Activated service 'legacy_ssl' on no ports
+portmanager         [1minfo[0m	Activated service 's2s' on [::]:5269, [*]:5269
+c2s3a5c0bb0         [1minfo[0m	Client connected
+c2s3a5c0bb0         [1minfo[0m	Client disconnected: closed
+c2s3a5c7a80         [1minfo[0m	Client connected
+c2s3a5cdea0         [1minfo[0m	Client connected
+c2s3a5d75e0         [1minfo[0m	Client connected
+c2s3a5d75e0         [1minfo[0m	Stream encrypted (TLSv1.2 with ECDHE-RSA-AES256-GCM-SHA384)
+c2s3a5c7a80         [1minfo[0m	Stream encrypted (TLSv1.2 with ECDHE-RSA-AES256-GCM-SHA384)
+c2s3a5cdea0         [1minfo[0m	Stream encrypted (TLSv1.2 with ECDHE-RSA-AES256-GCM-SHA384)
+c2s3a5d75e0         [1minfo[0m	Authenticated as companero@ingserv99
+c2s3a5c7a80         [1minfo[0m	Authenticated as uo293890@ingserv99
+c2s3a5cdea0         [1minfo[0m	Authenticated as bot@ingserv99
+c2s3a62d8e0         [1minfo[0m	Client connected
+c2s3a62d8e0         [1minfo[0m	Stream encrypted (TLSv1.2 with ECDHE-RSA-AES256-GCM-SHA384)
+c2s3a62d8e0         [1minfo[0m	Authenticated as bot@ingserv99
+c2s3a5c7a80         [1minfo[0m	Client disconnected: connection closed
+c2s3a5cdea0         [1minfo[0m	Client disconnected: connection closed
+c2s3a5d75e0         [1minfo[0m	Client disconnected: connection closed
+c2s3a61e160         [1minfo[0m	Client connected
+c2s3a61e160         [1minfo[0m	Stream encrypted (TLSv1.2 with ECDHE-RSA-AES256-SHA)
+c2s3a61e160         [1minfo[0m	Authenticated as uo293890@ingserv99

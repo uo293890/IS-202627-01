@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Amigos</string>
+    <string name="refresh">Actualizar</string>
+    <string name="identify">Identificarse</string>
+    <string name="name_title">¿Quién eres?</string>
+    <string name="name_hint">Nombre existente en Amigos</string>
+    <string name="connect">Conectar</string>
+    <string name="cancel">Cancelar</string>
+</resources>

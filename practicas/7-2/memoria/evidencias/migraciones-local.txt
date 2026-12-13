@@ -1,0 +1,8 @@
+FCM sin credenciales: HTTP disponible; envios desactivados
+INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> e753fcc1a838, Creaci�n tabla amigos
+INFO  [alembic.runtime.migration] Running upgrade e753fcc1a838 -> a9d678823200, anadir device a amigos
+Demo: 4 amigos ficticios, sin tokens; base nueva
+FCM sin credenciales: HTTP disponible; envios desactivados
+La BD ya tiene tablas; no se ha modificado

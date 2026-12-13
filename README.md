@@ -16,12 +16,13 @@ Repositorio de prácticas de laboratorio de `uo293890`. Cada sesión tiene su c�
 | [5](practicas/5) | HTML5, Wowza, VOD, directo y streaming adaptativo | [Memoria](practicas/5/memoria/memoria.md) · [PDF](practicas/5/memoria/memoria.pdf) |
 | [6](practicas/6) | XMPP, Prosody, Pidgin, federación y bot Python | [Memoria](practicas/6/memoria/memoria.md) · [PDF](practicas/6/memoria/memoria.pdf) |
 | [7.1](practicas/7-1) | Android, Kotlin, Retrofit, corutinas, ViewModel y LiveData | [Memoria](practicas/7-1/memoria/memoria.md) · [PDF](practicas/7-1/memoria/memoria.pdf) |
+| [7.2](practicas/7-2) | Amigos: mapas, GPS, REST y FCM; verificación completa pendiente | [Memoria en preparación](practicas/7-2/memoria/memoria.md) · [PDF](practicas/7-2/memoria/memoria.pdf) |
 
 ## Organización
 
 ```text
 practicas/
-  1-3/  1-4/  2-1/  2-2/  2-3/  3/  4/  5/  6/  7-1/
+  1-3/  1-4/  2-1/  2-2/  2-3/  3/  4/  5/  6/  7-1/  7-2/
     codigo y configuracion de cada sesion
     memoria/
       memoria.md

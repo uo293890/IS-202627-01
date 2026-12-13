@@ -2,12 +2,14 @@
 from app import create_app, db
 from app.models import Amigo
 from sqlalchemy import inspect
+from flask_migrate import upgrade
+from pathlib import Path
 
 app = create_app('production')
 with app.app_context():
     if inspect(db.engine).get_table_names():
         raise SystemExit('La BD ya tiene tablas; no se ha modificado')
-    db.create_all()
+    upgrade(directory=str(Path(__file__).with_name('migrations')))
     db.session.add_all([
         Amigo(name='Alumno', lati='43.3623', longi='-5.8494'),
         Amigo(name='Ana', lati='48.8583', longi='2.2944'),

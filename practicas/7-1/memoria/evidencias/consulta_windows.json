@@ -1,0 +1,6 @@
+{
+  "solicitud": "https://api.frankfurter.app/latest?from=EUR&to=USD",
+  "url_final": "https://api.frankfurter.dev/v1/latest?from=EUR&to=USD",
+  "estado_http": 200,
+  "fecha_utc": "2026-12-13T10:21:41.106152+00:00"
+}

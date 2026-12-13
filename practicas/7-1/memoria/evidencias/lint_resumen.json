@@ -1,0 +1,11 @@
+{
+  "OldTargetApi": 1,
+  "UnusedAttribute": 1,
+  "AndroidGradlePluginVersion": 1,
+  "GradleDependency": 11,
+  "NewerVersionAvailable": 4,
+  "UsingOnClickInXml": 2,
+  "UnusedResources": 2,
+  "UseTomlInstead": 8,
+  "ContentDescription": 2
+}

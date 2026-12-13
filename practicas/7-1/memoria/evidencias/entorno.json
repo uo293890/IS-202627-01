@@ -1,0 +1,20 @@
+{
+  "fecha_ejecucion": "2026-12-13",
+  "android_studio": "AI-253.32098.37.2534.15336583",
+  "agp": "9.2.1",
+  "gradle": "9.4.1",
+  "jdk": "21.0.10",
+  "compileSdk": 35,
+  "targetSdk": 35,
+  "minSdk": 21,
+  "buildTools": "36.1.0",
+  "dispositivo": "Pixel 5",
+  "avd": "IS_Converter_API35",
+  "imagen": "system-images;android-35;google_apis_playstore;x86_64",
+  "revision_imagen": 9,
+  "emulador": "37.3.10.0",
+  "acelerador": "WHPX",
+  "gpu": "swiftshader; Vulkan deshabilitado",
+  "teclado_fisico": true,
+  "dns_personalizado_necesario": false
+}

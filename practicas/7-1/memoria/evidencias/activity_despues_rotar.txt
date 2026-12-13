@@ -1,0 +1,7 @@
+--------- beginning of main
+12-13 11:38:03.519  2151  2151 D ConverterAntesVM: Solicitud en onCreate activity=253125975
+12-13 11:38:06.049  2151  2151 D ConverterAntesVM: Cambio actualizado: 1.082 activity=106000157
+12-13 11:38:29.213  2151  2151 D ConverterAntesVM: Solicitud en onCreate activity=210174345
+12-13 11:38:29.596  2151  2151 D ConverterAntesVM: Cambio actualizado: 1.082 activity=190741401
+12-13 11:38:38.713  2151  2151 D ConverterAntesVM: Solicitud en onCreate activity=149797497
+12-13 11:38:39.100  2151  2151 D ConverterAntesVM: Cambio actualizado: 1.082 activity=22614830

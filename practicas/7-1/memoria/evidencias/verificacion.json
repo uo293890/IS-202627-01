@@ -1,0 +1,26 @@
+{
+  "resultado": "OK",
+  "tasa_observada": 1.082,
+  "fecha_tasa": "2026-12-11",
+  "sin_viewmodel_solicitudes": 3,
+  "con_viewmodel_actividades_creadas": 4,
+  "con_viewmodel_instancias": 1,
+  "con_viewmodel_solicitudes": 1,
+  "rotaciones_conservan_tasa_e_importes": true,
+  "conversion_fija": {
+    "euros": 100,
+    "dolares": 116
+  },
+  "conversion_servicio": {
+    "euros": 100,
+    "dolares": 108.2
+  },
+  "conversion_inversa_tras_rotar_euros": 100.0,
+  "error_hilo_principal_observado": true,
+  "tests": 6,
+  "fallos": 0,
+  "errores_tests": 0,
+  "errores_lint": 0,
+  "avisos_lint": 32,
+  "experimentos_excluidos_release": true
+}

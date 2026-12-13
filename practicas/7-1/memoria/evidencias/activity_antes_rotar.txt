@@ -1,0 +1,2 @@
+--------- beginning of main
+12-13 11:38:03.519  2151  2151 D ConverterAntesVM: Solicitud en onCreate activity=253125975

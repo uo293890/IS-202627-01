@@ -1,0 +1,8 @@
+--------- beginning of main
+12-13 11:41:26.059  4281  4281 D ConverterVM: ViewModel creado id=62706317
+12-13 11:41:26.060  4281  4281 D ConverterActivity: onCreate activity=207165736 vm=62706317
+12-13 11:41:26.060  4281  4281 D ConverterVM: Solicitud 1 id=62706317
+12-13 11:41:28.360  4281  4281 D ConverterVM: Cambio actualizado: 1.082 fecha=2026-12-11 id=62706317
+12-13 11:42:24.674  4281  4281 D ConverterActivity: onCreate activity=40125247 vm=62706317
+12-13 11:42:53.014  4281  4281 D ConverterActivity: onCreate activity=51573486 vm=62706317
+12-13 11:43:07.789  4281  4281 D ConverterActivity: onCreate activity=136159858 vm=62706317

@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"><application>
+<activity android:name=".FixedRateActivity" android:exported="true" />
+<activity android:name=".ToastActivity" android:exported="true" />
+<activity android:name=".BlockingActivity" android:exported="true" />
+<activity android:name=".ActivityRateActivity" android:exported="true" />
+</application></manifest>

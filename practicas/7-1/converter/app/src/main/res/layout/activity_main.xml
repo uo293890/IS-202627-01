@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:focusableInTouchMode="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/app_name" android:textSize="28sp" android:textStyle="bold"
+            android:layout_marginBottom="24dp" android:accessibilityHeading="true" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <EditText android:id="@+id/editTextEuros" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="2" android:inputType="numberDecimal" android:hint="@string/euros"
+                android:contentDescription="@string/euros" android:importantForAutofill="no" android:minHeight="56dp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/euro_symbol" android:padding="8dp" />
+            <Button android:id="@+id/buttonToDollars" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="@string/button_to_dollars" android:onClick="onClickToDollars" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <EditText android:id="@+id/editTextDollars" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="2" android:inputType="numberDecimal" android:hint="@string/dollars"
+                android:contentDescription="@string/dollars" android:importantForAutofill="no" android:minHeight="56dp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dollar_symbol" android:padding="8dp" />
+            <Button android:id="@+id/buttonToEuros" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="@string/button_to_euros" android:onClick="onClickToEuros" />
+        </LinearLayout>
+        <TextView android:id="@+id/rateText" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="@string/rate_pending" android:textSize="16sp"
+            android:accessibilityLiveRegion="polite" />
+        <Button android:id="@+id/retryButton" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/retry" android:visibility="gone" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

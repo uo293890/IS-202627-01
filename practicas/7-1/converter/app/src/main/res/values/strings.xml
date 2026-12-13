@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Converter</string>
+    <string name="button_to_dollars">To Dollars</string>
+    <string name="button_to_euros">To Euros</string>
+    <string name="euro_symbol">€</string>
+    <string name="dollar_symbol">$</string>
+    <string name="euros">Euros</string>
+    <string name="dollars">Dollars</string>
+    <string name="rate_pending">Consultando el cambio…</string>
+    <string name="rate_loading">Consultando… Cambio inicial: 1 € = %1$.4f $</string>
+    <string name="rate_initial">Cambio inicial: 1 € = %1$.4f $</string>
+    <string name="rate_updated">1 € = %1$.4f $\nFecha de la tasa: %2$s</string>
+    <string name="rate_error">No se pudo actualizar. Cambio inicial: 1 € = %1$.4f $</string>
+    <string name="invalid_amount">Introduce una cantidad válida y no negativa</string>
+    <string name="retry">Reintentar</string>
+    <string name="button_pressed">¡Me han pulsado!</string>
+    <string name="rate_toast">Cambio actualizado: %1$.4f</string>
+</resources>

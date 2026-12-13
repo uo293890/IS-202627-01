@@ -15,3 +15,9 @@
 **/*.sqlite3
 .env
 **/.env
+
+# Credenciales de la sesion 7.2
+**/google-services.json
+**/serviceAccount.json
+**/*adminsdk*.json
+**/amigos.properties

@@ -1,0 +1,15 @@
+.cache/
+secrets/
+**/google-services.json
+**/serviceAccount.json
+**/*adminsdk*.json
+**/amigos.properties
+**/build/
+**/local.properties
+**/.gradle/
+**/.idea/
+**/.kotlin/
+**/*.apk
+**/*.aab
+**/*.jks
+**/*.keystore

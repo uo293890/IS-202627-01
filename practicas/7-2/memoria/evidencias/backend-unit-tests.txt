@@ -1,0 +1,25 @@
+test_actualizar_token_no_crea_bucle_de_avisos (test_backend.BackendTest.test_actualizar_token_no_crea_bucle_de_avisos) ... FCM sin credenciales: HTTP disponible; envios desactivados
+C:\Users\frxng\Documents\Codex\2026-11-16\tengo-una-asignatura-que-se-llama\work\is72-venv\Lib\site-packages\flask_sqlalchemy\query.py:30: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  rv = self.get(ident)
+ok
+test_alta_baja_y_nombres (test_backend.BackendTest.test_alta_baja_y_nombres) ... FCM sin credenciales: HTTP disponible; envios desactivados
+ok
+test_api_coordenadas_y_notificacion_despues_commit (test_backend.BackendTest.test_api_coordenadas_y_notificacion_despues_commit) ... FCM sin credenciales: HTTP disponible; envios desactivados
+ok
+test_html_conserva_token_oculto_y_notifica (test_backend.BackendTest.test_html_conserva_token_oculto_y_notifica) ... FCM sin credenciales: HTTP disponible; envios desactivados
+ok
+test_peticion_invalida_no_escribe_ni_notifica (test_backend.BackendTest.test_peticion_invalida_no_escribe_ni_notifica) ... FCM sin credenciales: HTTP disponible; envios desactivados
+ok
+test_tokens_no_vacios_y_sin_duplicados (test_backend.BackendTest.test_tokens_no_vacios_y_sin_duplicados) ... FCM sin credenciales: HTTP disponible; envios desactivados
+ok
+test_fallo_fcm_no_rompe_la_funcion (test_backend.FcmTest.test_fallo_fcm_no_rompe_la_funcion) ... C:\Users\frxng\Documents\Codex\2026-11-16\tengo-una-asignatura-que-se-llama\work\IS-202627-01\practicas\7-2\backend\app\fcm.py:47: DeprecationWarning: MulticastMessage.tokens is deprecated. Use MulticastMessage.fids instead.
+  mensaje = messaging.MulticastMessage(
+Error de envio FCM (ConnectionError)
+ok
+test_lotes_500_y_deduplicacion (test_backend.FcmTest.test_lotes_500_y_deduplicacion) ... ok
+test_sin_credenciales_no_se_envia (test_backend.FcmTest.test_sin_credenciales_no_se_envia) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.246s
+
+OK

@@ -1,0 +1,22 @@
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Amigo - Modificar datos</title>
+  </head>
+  <body>
+  <h1>Amigo - Modificar datos</h1>
+  <form action="/html/save_amigo" method="POST">
+    <input type="hidden" name="id" value="{{amigo.id}}"/>
+    <label for="name">Nombre</label>
+    <input type="text" name="name" value="{{amigo.name if amigo else ''}}"></br>
+    <label for="longi">Longitud</label>
+    <input type="text" name="longi" value="{{amigo.longi if amigo else ''}}"></br>
+    <label for="lati">Latitud</label>
+    <input type="text" name="lati" value="{{amigo.lati if amigo else ''}}"></br>
+    <label for="device">Dispositivo</label>
+    <textarea id="device" name="device" maxlength="4096" placeholder="Vacio: conservar el token actual"></textarea><br>
+    <label><input type="checkbox" name="borrar_device" value="si">Borrar registro del dispositivo</label><br>
+    <input type="submit" value="Enviar">
+  </form>
+  </body>
+</html>

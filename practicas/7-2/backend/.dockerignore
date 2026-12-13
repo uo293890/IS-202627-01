@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+instance/
+basedatos*/
+.env
+.git/
+serviceAccount.json
+*adminsdk*.json
+google-services.json
+secrets/
+.cache/
+tests/

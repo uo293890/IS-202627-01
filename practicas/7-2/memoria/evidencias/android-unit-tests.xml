@@ -1,26 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="es.uniovi.amigos.AmigosTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-13T11:32:21.662Z" hostname="FRAN" time="0.683">
+<testsuite name="es.uniovi.amigos.AmigosTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-13T16:49:52.639Z" hostname="FRAN" time="0.614">
   <properties/>
-  <testcase name="retrofitAceptaCoordenadasComoCadenas" classname="es.uniovi.amigos.AmigosTest" time="0.576"/>
-  <testcase name="posicionInvalidaNoDebePintarse" classname="es.uniovi.amigos.AmigosTest" time="0.0"/>
-  <testcase name="putConservaElContratoDeCadenasDeP22" classname="es.uniovi.amigos.AmigosTest" time="0.029"/>
-  <testcase name="nombreInexistenteNoActualizaOtroUsuario" classname="es.uniovi.amigos.AmigosTest" time="0.029"/>
-  <testcase name="gpsAntesDelIdSeEnviaAlResolverLaIdentidad" classname="es.uniovi.amigos.AmigosTest" time="0.02"/>
-  <testcase name="errorDeRedConservaLaUltimaLista" classname="es.uniovi.amigos.AmigosTest" time="0.008"/>
-  <testcase name="denegarGpsNoInterrumpeLaConsultaDeAmigos" classname="es.uniovi.amigos.AmigosTest" time="0.008"/>
+  <testcase name="retrofitAceptaCoordenadasComoCadenas" classname="es.uniovi.amigos.AmigosTest" time="0.518"/>
+  <testcase name="posicionInvalidaNoDebePintarse" classname="es.uniovi.amigos.AmigosTest" time="0.001"/>
+  <testcase name="putConservaElContratoDeCadenasDeP22" classname="es.uniovi.amigos.AmigosTest" time="0.026"/>
+  <testcase name="nombreInexistenteNoActualizaOtroUsuario" classname="es.uniovi.amigos.AmigosTest" time="0.026"/>
+  <testcase name="gpsAntesDelIdSeEnviaAlResolverLaIdentidad" classname="es.uniovi.amigos.AmigosTest" time="0.016"/>
+  <testcase name="errorDeRedConservaLaUltimaLista" classname="es.uniovi.amigos.AmigosTest" time="0.007"/>
+  <testcase name="denegarGpsNoInterrumpeLaConsultaDeAmigos" classname="es.uniovi.amigos.AmigosTest" time="0.009"/>
   <testcase name="registroDeTokenUsaElIdDeLaConsulta" classname="es.uniovi.amigos.AmigosTest" time="0.004"/>
   <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[dic 13, 2026 12:32:22 P. M. okhttp3.mockwebserver.MockWebServer$3 execute
-INFORMACIÓN: MockWebServer[53798] starting to accept connections
-dic 13, 2026 12:32:22 P. M. okhttp3.mockwebserver.MockWebServer$4 processOneRequest
-INFORMACIÓN: MockWebServer[53798] received request: GET /api/amigos HTTP/1.1 and responded: HTTP/1.1 200 OK
-dic 13, 2026 12:32:22 P. M. okhttp3.mockwebserver.MockWebServer$3 acceptConnections
-INFORMACIÓN: MockWebServer[53798] done accepting connections: Socket closed
-dic 13, 2026 12:32:22 P. M. okhttp3.mockwebserver.MockWebServer$3 execute
-INFORMACIÓN: MockWebServer[53800] starting to accept connections
-dic 13, 2026 12:32:22 P. M. okhttp3.mockwebserver.MockWebServer$4 processOneRequest
-INFORMACIÓN: MockWebServer[53800] received request: PUT /api/amigo/7 HTTP/1.1 and responded: HTTP/1.1 200 OK
-dic 13, 2026 12:32:22 P. M. okhttp3.mockwebserver.MockWebServer$3 acceptConnections
-INFORMACIÓN: MockWebServer[53800] done accepting connections: Socket closed
+  <system-err><![CDATA[dic 13, 2026 5:49:52 P. M. okhttp3.mockwebserver.MockWebServer$3 execute
+INFORMACIÓN: MockWebServer[61714] starting to accept connections
+dic 13, 2026 5:49:53 P. M. okhttp3.mockwebserver.MockWebServer$4 processOneRequest
+INFORMACIÓN: MockWebServer[61714] received request: GET /api/amigos HTTP/1.1 and responded: HTTP/1.1 200 OK
+dic 13, 2026 5:49:53 P. M. okhttp3.mockwebserver.MockWebServer$3 acceptConnections
+INFORMACIÓN: MockWebServer[61714] done accepting connections: Socket closed
+dic 13, 2026 5:49:53 P. M. okhttp3.mockwebserver.MockWebServer$3 execute
+INFORMACIÓN: MockWebServer[61716] starting to accept connections
+dic 13, 2026 5:49:53 P. M. okhttp3.mockwebserver.MockWebServer$4 processOneRequest
+INFORMACIÓN: MockWebServer[61716] received request: PUT /api/amigo/7 HTTP/1.1 and responded: HTTP/1.1 200 OK
+dic 13, 2026 5:49:53 P. M. okhttp3.mockwebserver.MockWebServer$3 acceptConnections
+INFORMACIÓN: MockWebServer[61716] done accepting connections: Socket closed
 ]]></system-err>
 </testsuite>

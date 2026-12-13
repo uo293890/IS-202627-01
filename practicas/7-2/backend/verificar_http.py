@@ -12,6 +12,7 @@ import requests
 parser = argparse.ArgumentParser()
 parser.add_argument('--base', default='http://127.0.0.1:8072')
 parser.add_argument('--salida', type=Path, required=True)
+parser.add_argument('--entorno', default='Backend HTTP; tipo de despliegue no comprobado por este script')
 args = parser.parse_args()
 session = requests.Session()
 steps = []
@@ -40,7 +41,7 @@ finally:
     if friend_id is not None:
         call('DELETE', f'/api/amigo/{friend_id}', 204)
 result = {'fecha_utc': datetime.now(timezone.utc).isoformat(), 'resultado': 'OK',
-          'alcance': 'HTTP real contra backend local SQLite/Flask; no Docker ni FCM real',
+          'alcance': args.entorno + '; esta prueba HTTP no acredita entrega FCM',
           'pasos': steps, 'limpieza': 'Solo se borro el amigo temporal creado por esta prueba'}
 args.salida.write_text(json.dumps(result, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
 print(f'OK: {len(steps)} intercambios HTTP; solo datos propios de prueba')

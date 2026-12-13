@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Ingenieria de Servicios - simulacion" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Dos posiciones ficticias en Oviedo</name></metadata>
+  <trk><name>Prueba GPS Amigos</name><trkseg>
+    <trkpt lat="43.3623" lon="-5.8494"><ele>230</ele><time>2026-12-13T16:40:00Z</time></trkpt>
+    <trkpt lat="43.3700" lon="-5.8500"><ele>235</ele><time>2026-12-13T16:40:20Z</time></trkpt>
+  </trkseg></trk>
+</gpx>

@@ -3,11 +3,11 @@
 [Memoria en preparación](memoria/memoria.md) · [PDF](memoria/memoria.pdf) ·
 [Capturas reales](memoria/capturas) · [Evidencias](memoria/evidencias)
 
-**Estado: desarrollo preparado; verificación completa pendiente.** El mapa se ha
-ejecutado en el emulador. Pasan ocho pruebas Android y nueve del backend. Falta
-completar las pruebas reales de GPS, HTTPS público/ngrok, MariaDB/Docker en Ubuntu
-y notificaciones FCM. Firebase exige activar la verificación en dos pasos de la
-cuenta de Google; no se ha creado un proyecto ni una clave de servicio.
+**Estado: verificación completa pendiente.** Ya funcionan mapa, amigos, polling,
+identidad y giro, GPS simulado y el backend Docker/MariaDB de Ubuntu. El proyecto
+Firebase está creado y se ha registrado un token FCM real. Pasan ocho pruebas
+Android y nueve del backend. Faltan HTTPS/ngrok y la prueba real de los avisos FCM;
+la clave privada del servidor espera autorización y ngrok espera inicio de sesión.
 
 ## Estructura
 
@@ -39,8 +39,9 @@ las bases de otras prácticas.
 
 ## Firebase y HTTPS
 
-La configuración real aún está pendiente. Tras disponer del proyecto, colocar
-la clave de servidor en `secrets/serviceAccount.json` (permisos 600); el contenedor
+El proyecto y la configuración Android ya funcionan. Falta autorizar la clave
+del servidor y configurar HTTPS. Colocar la clave autorizada en
+`secrets/serviceAccount.json` (permisos 600); el contenedor
 la lee desde un montaje de solo lectura, fuera de la imagen. Se excluye de Git
 y de la construcción Docker. Re-crear el contenedor después de incorporarla:
 
@@ -71,12 +72,13 @@ pip install -r requirements.txt
 python -m unittest discover -s tests -v
 ```
 
-Las pruebas FCM usan un transporte simulado para comprobar los lotes y fallos;
-no se presentan como mensajes recibidos desde Google. En Windows se ha probado
-el backend con SQLite aislada y Flask en `127.0.0.1:8072`, además de editar una
-posición real desde el navegador. Eso no sustituye la comprobación Docker/MariaDB.
+Las pruebas unitarias FCM usan un transporte simulado para comprobar lotes y
+fallos; no se presentan como mensajes recibidos desde Google. Además se ha probado
+el backend real en Docker/MariaDB, con Nginx y Gunicorn. El puerto local 8072 de
+Windows se reenvía por SSH a Ubuntu. Las primeras pruebas SQLite se conservan
+identificadas como tales. Los tokens reales se ocultan en las evidencias.
 
-Para terminar: desbloquear Firebase y Ubuntu, aceptar el permiso GPS del emulador,
-configurar los dos JSON privados y ngrok, registrar el token, enviar la prueba de
-consola y Python, comprobar web/API -> FCM -> nuevo GET y GPS -> PUT -> FCM.
+Para terminar: autorizar y montar la clave privada del servidor, iniciar sesión
+en ngrok y configurar HTTPS; enviar las pruebas de consola y Python y comprobar
+web/API -> FCM -> nuevo GET y GPS -> PUT -> FCM sin polling.
 Después se incorporarán las capturas restantes y se cerrará la memoria.

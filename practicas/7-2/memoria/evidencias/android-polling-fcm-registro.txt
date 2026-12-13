@@ -1,0 +1,180 @@
+--------- beginning of main
+12-13 12:22:24.474  5297  5297 D AmigosVM: ViewModel creado vm=66435766
+12-13 12:22:24.724  5297  5297 D AmigosActivity: onCreate activity=136369533 vm=66435766 id=null
+12-13 12:22:24.815  5297  5297 D AmigosActivity: Observer notificado; n=0
+12-13 17:32:53.002  7259  7259 D AmigosVM: ViewModel creado vm=66435766
+12-13 17:32:53.196  7259  7259 D AmigosActivity: onCreate activity=45785044 vm=66435766 id=null
+12-13 17:32:53.389  7259  7259 D AmigosActivity: Observer notificado; n=0
+12-13 17:32:54.602  7259  7259 D AmigosActivity: Observer notificado; n=4
+12-13 17:32:54.725  7259  7259 D AmigosVM: GET amigos OK n=4 motivo=reanudar; despues de publicar LiveData
+12-13 17:32:57.406  7259  7259 D AmigosVM: Posicion GPS recibida; identidad lista=false
+12-13 17:36:09.465  7259  7259 D AmigosVM: Identidad resuelta id=1
+12-13 17:36:10.068  7259  7259 D AmigosVM: PUT posicion OK id=1
+12-13 17:36:14.861  7259  7259 D AmigosActivity: onCreate activity=136159858 vm=66435766 id=1
+12-13 17:36:15.171  7259  7259 D AmigosActivity: Observer notificado; n=4
+12-13 17:36:15.748  7259  7259 D AmigosActivity: Observer notificado; n=4
+12-13 17:36:15.754  7259  7259 D AmigosVM: GET amigos OK n=4 motivo=reanudar; despues de publicar LiveData
+12-13 17:36:18.596  7259  7259 D AmigosVM: Posicion GPS recibida; identidad lista=true
+12-13 17:36:18.699  7259  7259 D AmigosVM: PUT posicion OK id=1
+12-13 17:36:26.157  7259  7259 D AmigosActivity: onCreate activity=217698843 vm=66435766 id=1
+12-13 17:36:26.338  7259  7259 D AmigosActivity: Observer notificado; n=4
+12-13 17:36:26.739  7259  7259 D AmigosActivity: Observer notificado; n=4
+12-13 17:36:26.748  7259  7259 D AmigosVM: GET amigos OK n=4 motivo=reanudar; despues de publicar LiveData
+12-13 17:36:30.563  7259  7259 D AmigosVM: Posicion GPS recibida; identidad lista=true
+12-13 17:36:31.105  7259  7259 D AmigosVM: PUT posicion OK id=1
+12-13 17:38:50.666  7259  7259 D AmigosVM: Posicion GPS recibida; identidad lista=true
+12-13 17:38:51.189  7259  7259 D AmigosVM: PUT posicion OK id=1
+12-13 17:38:55.663  7259  7259 D AmigosVM: Posicion GPS recibida; identidad lista=true
+12-13 17:38:56.210  7259  7259 D AmigosVM: PUT posicion OK id=1
+12-13 17:39:00.667  7259  7259 D AmigosVM: Posicion GPS recibida; identidad lista=true
+12-13 17:39:01.194  7259  7259 D AmigosVM: PUT posicion OK id=1
+12-13 17:39:05.672  7259  7259 D AmigosVM: Posicion GPS recibida; identidad lista=true
+12-13 17:39:05.846  7259  7259 D AmigosVM: PUT posicion OK id=1
+12-13 17:39:10.674  7259  7259 D AmigosVM: Posicion GPS recibida; identidad lista=true
+12-13 17:39:11.193  7259  7259 D AmigosVM: PUT posicion OK id=1
+12-13 17:47:33.884  7946  7946 D AmigosVM: ViewModel creado vm=10533903
+12-13 17:47:34.227  7946  7946 D AmigosActivity: onCreate activity=222644206 vm=10533903 id=null
+12-13 17:47:34.524  7946  7946 D AmigosActivity: Observer notificado; n=0
+12-13 17:47:35.974  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:47:36.139  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=reanudar; despues de publicar LiveData
+12-13 17:47:36.677  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:47:36.716  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=reanudar; despues de publicar LiveData
+12-13 17:47:36.869  7946  8025 D AmigosFCM: Nuevo token FCM recibido (valor oculto)
+12-13 17:47:38.119  7946  7946 D AmigosVM: Posicion GPS recibida; identidad lista=false
+12-13 17:47:39.455  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:47:39.457  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:47:44.466  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:47:44.467  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:47:49.610  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:47:49.613  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:47:54.518  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:47:54.524  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:47:59.528  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:47:59.531  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:48:04.543  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:48:04.545  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:48:06.534  7946  7946 D AmigosVM: Identidad resuelta id=1
+12-13 17:48:06.891  7946  7946 D AmigosVM: PUT posicion OK id=1
+12-13 17:48:06.943  7946  7946 D AmigosVM: Registro FCM: HTTP 200 (token oculto)
+12-13 17:48:09.518  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:48:09.522  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:48:14.524  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:48:14.528  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:48:19.534  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:48:19.538  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:48:24.539  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:48:24.540  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:48:29.549  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:48:29.552  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:48:34.555  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:48:34.558  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:48:39.563  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:48:39.569  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:48:44.573  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:48:44.576  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:48:49.583  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:48:49.584  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:48:54.589  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:48:54.589  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:48:59.597  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:48:59.598  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:49:04.603  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:49:04.606  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:49:09.610  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:49:09.610  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:49:14.619  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:49:14.621  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:49:19.625  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:49:19.626  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:49:24.627  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:49:24.629  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:49:29.639  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:49:29.640  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:49:34.647  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:49:34.650  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:49:39.653  7946  7946 D AmigosActivity: Observer notificado; n=5
+12-13 17:49:39.655  7946  7946 D AmigosVM: GET amigos OK n=5 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:49:44.661  7946  7946 D AmigosActivity: Observer notificado; n=5
+12-13 17:49:44.663  7946  7946 D AmigosVM: GET amigos OK n=5 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:49:49.676  7946  7946 D AmigosActivity: Observer notificado; n=5
+12-13 17:49:49.677  7946  7946 D AmigosVM: GET amigos OK n=5 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:49:54.688  7946  7946 D AmigosActivity: Observer notificado; n=5
+12-13 17:49:54.692  7946  7946 D AmigosVM: GET amigos OK n=5 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:49:59.680  7946  7946 D AmigosActivity: Observer notificado; n=5
+12-13 17:49:59.685  7946  7946 D AmigosVM: GET amigos OK n=5 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:50:04.697  7946  7946 D AmigosActivity: Observer notificado; n=5
+12-13 17:50:04.701  7946  7946 D AmigosVM: GET amigos OK n=5 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:50:09.715  7946  7946 D AmigosActivity: Observer notificado; n=5
+12-13 17:50:09.717  7946  7946 D AmigosVM: GET amigos OK n=5 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:50:14.714  7946  7946 D AmigosActivity: Observer notificado; n=5
+12-13 17:50:14.715  7946  7946 D AmigosVM: GET amigos OK n=5 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:50:19.715  7946  7946 D AmigosActivity: Observer notificado; n=5
+12-13 17:50:19.718  7946  7946 D AmigosVM: GET amigos OK n=5 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:50:24.728  7946  7946 D AmigosActivity: Observer notificado; n=5
+12-13 17:50:24.730  7946  7946 D AmigosVM: GET amigos OK n=5 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:50:29.735  7946  7946 D AmigosActivity: Observer notificado; n=5
+12-13 17:50:29.739  7946  7946 D AmigosVM: GET amigos OK n=5 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:50:34.729  7946  7946 D AmigosActivity: Observer notificado; n=5
+12-13 17:50:34.730  7946  7946 D AmigosVM: GET amigos OK n=5 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:50:39.736  7946  7946 D AmigosActivity: Observer notificado; n=5
+12-13 17:50:39.737  7946  7946 D AmigosVM: GET amigos OK n=5 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:50:44.743  7946  7946 D AmigosActivity: Observer notificado; n=5
+12-13 17:50:44.744  7946  7946 D AmigosVM: GET amigos OK n=5 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:50:49.752  7946  7946 D AmigosActivity: Observer notificado; n=5
+12-13 17:50:49.754  7946  7946 D AmigosVM: GET amigos OK n=5 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:50:54.758  7946  7946 D AmigosActivity: Observer notificado; n=5
+12-13 17:50:54.759  7946  7946 D AmigosVM: GET amigos OK n=5 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:50:59.762  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:50:59.763  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:51:04.767  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:51:04.768  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:51:09.773  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:51:09.775  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:51:14.778  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:51:14.778  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:51:19.798  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:51:19.799  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:51:24.793  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:51:24.794  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:51:29.802  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:51:29.805  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:51:34.806  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:51:34.809  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:51:39.812  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:51:39.814  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:51:44.819  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:51:44.819  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:51:49.831  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:51:49.834  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:51:54.844  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:51:54.846  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:51:59.840  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:51:59.844  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:52:04.851  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:52:04.853  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:52:09.860  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:52:09.862  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:52:14.869  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:52:14.872  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:52:19.872  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:52:19.874  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:52:24.882  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:52:24.886  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:52:29.883  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:52:29.886  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:52:34.900  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:52:34.905  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:52:39.898  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:52:39.899  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:52:44.904  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:52:44.906  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:52:49.910  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:52:49.911  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:52:54.913  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:52:54.915  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:52:59.919  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:52:59.920  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:53:04.925  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:53:04.927  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData
+12-13 17:53:09.929  7946  7946 D AmigosActivity: Observer notificado; n=4
+12-13 17:53:09.931  7946  7946 D AmigosVM: GET amigos OK n=4 motivo=polling 5 s; despues de publicar LiveData

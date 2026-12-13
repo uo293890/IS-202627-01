@@ -8,9 +8,11 @@ El proyecto usa la configuración Gradle/SDK compatible comprobada en la 7.1.
 
 Compilan debug y release; pasan ocho pruebas unitarias y lint termina sin errores
 (con avisos de versiones y presentación). Se ha ejecutado y capturado el mapa
-inicial y el centrado en Europa. La entrega de notificaciones reales FCM y el GPS
-en el emulador están pendientes de la configuración privada y los permisos del
-usuario; las pruebas unitarias emplean dobles y no acreditan una entrega FCM.
+inicial, el mapa con amigos y el centrado en Europa. Se han comprobado identidad,
+giro, GPS con la ruta ficticia GPX y polling con altas/bajas contra MariaDB de
+Ubuntu. Firebase cliente ya obtiene y registra un token real. La entrega real de
+notificaciones y HTTPS/ngrok siguen pendientes; los dobles unitarios no acreditan
+una entrega FCM.
 
 ## Configuración privada
 

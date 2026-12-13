@@ -1,0 +1,9 @@
+{
+  "inicio_utc": "2026-12-13T17:07:42.843176+00:00",
+  "duracion_segundos": 20,
+  "pid": "8570",
+  "gets_iniciales": 1,
+  "gets_finales": 1,
+  "nuevos_gets_sin_avisos": 0,
+  "polling_en_pid": false
+}

@@ -1,0 +1,10 @@
+--------- beginning of main
+12-13 18:06:40.859  8570  8570 D AmigosVM: ViewModel creado vm=121359120
+12-13 18:06:41.157  8570  8570 D AmigosActivity: onCreate activity=55756191 vm=121359120 id=null
+12-13 18:06:42.116  8570  8570 D AmigosActivity: Observer notificado; n=0
+12-13 18:06:43.574  8570  8570 D AmigosActivity: Observer notificado; n=4
+12-13 18:06:43.632  8570  8570 D AmigosVM: GET amigos OK n=4 motivo=reanudar; despues de publicar LiveData
+12-13 18:06:46.079  8570  8570 D AmigosVM: Posicion GPS recibida; identidad lista=false
+12-13 18:07:22.946  8570  8570 D AmigosVM: Identidad resuelta id=1
+12-13 18:07:23.316  8570  8570 D AmigosVM: PUT posicion OK id=1
+12-13 18:07:23.914  8570  8570 D AmigosVM: Registro FCM: HTTP 200 (token oculto)

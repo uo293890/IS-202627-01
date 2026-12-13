@@ -41,6 +41,8 @@ titulo = ParagraphStyle('Titulo', parent=normal, fontName='Arial-Bold', fontSize
                         leading=30, spaceAfter=19)
 encabezado = ParagraphStyle('Apartado', parent=normal, fontName='Arial-Bold', fontSize=17,
                             leading=21, spaceAfter=13, keepWithNext=True)
+subapartado = ParagraphStyle('Subapartado', parent=normal, fontName='Arial-Bold', fontSize=13,
+                            leading=17, spaceBefore=10, spaceAfter=9, keepWithNext=True)
 caption = ParagraphStyle('Figura', parent=normal, fontSize=8.6, leading=11.5,
                          spaceBefore=6, spaceAfter=8)
 codigo = ParagraphStyle('Codigo', fontName='Mono', fontSize=8.6, leading=11.5,
@@ -65,7 +67,7 @@ class Captura(Flowable):
         self.ruta = str(ruta)
         with PILImage.open(ruta) as original:
             im = original.convert('RGB')
-        if ruta.name.startswith(('04-', '06-', '07-')):
+        if ruta.name.startswith(('04-', '06-', '07-', '14-')):
             blanco = PILImage.new('RGB', im.size, 'white')
             bbox = ImageChops.difference(im, blanco).getbbox()
             if bbox:
@@ -75,6 +77,13 @@ class Captura(Flowable):
             im = im.crop((0, 350, im.width, 555))
         elif ruta.name.startswith('05-'):
             alto = min(alto, 290)
+        elif ruta.name.startswith(('08-', '15-')):
+            alto = 420
+        elif ruta.name.startswith('10-'):
+            alto = min(alto, 205)
+        elif ruta.name.startswith('16-'):
+            im = im.crop((590, 310, 1530, 925))
+            alto = min(alto, 280)
         w, h = im.size
         self.imagen = ImageReader(im)
         self.escala = min(ancho / w, alto / h, 1.0)
@@ -155,6 +164,9 @@ for linea in lines:
         volcar()
         story.append(PageBreak())
         story.append(Paragraph(formato(linea[3:]), encabezado))
+    elif linea.startswith('### '):
+        volcar()
+        story.append(Paragraph(formato(linea[4:]), subapartado))
     elif linea.startswith('!['):
         volcar()
         imagenes = re.findall(r'!\[(.*?)\]\((.*?)\)', linea)

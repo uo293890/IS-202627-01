@@ -1,0 +1,53 @@
+{
+  "fecha_utc": "2026-12-13T16:49:07.861049+00:00",
+  "resultado": "OK",
+  "alcance": "Nginx, Gunicorn y MariaDB en Ubuntu, acceso privado por SSH; esta prueba HTTP no acredita entrega FCM",
+  "pasos": [
+    {
+      "metodo": "GET",
+      "ruta": "/api/amigos",
+      "estado": 200
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/amigos",
+      "estado": 200
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/amigo/byName/Verifica72_5d7b0bf5",
+      "estado": 200
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/amigo/5",
+      "estado": 200
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/amigo/5",
+      "estado": 200
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/amigo/5",
+      "estado": 422
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/amigo/5",
+      "estado": 200
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/amigo/byName/NoExisteVerifica72",
+      "estado": 404
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/amigo/5",
+      "estado": 204
+    }
+  ],
+  "limpieza": "Solo se borro el amigo temporal creado por esta prueba"
+}

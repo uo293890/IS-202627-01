@@ -7,6 +7,10 @@
 *.aab
 *.jks
 *.keystore
+google-services.json
+serviceAccount.json
+*adminsdk*.json
+amigos.properties
 .gradle
 /local.properties
 /.idea/caches

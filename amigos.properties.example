@@ -1,0 +1,2 @@
+# Copiar a amigos.properties (ignorado) y poner la URL HTTPS actual de ngrok.
+backend.url=https://TU-DOMINIO.ngrok-free.app/

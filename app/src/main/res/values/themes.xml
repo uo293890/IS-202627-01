@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Amigos" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">#176B63</item>
+        <item name="colorPrimaryVariant">#104E48</item>
+        <item name="colorSecondary">#EF9F34</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#104E48</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
